@@ -1,0 +1,878 @@
+{
+  "phases": [
+    {
+      "slug": "foundations",
+      "number": 1,
+      "title": {
+        "vi": "Nền tảng AI & dữ liệu",
+        "en": "AI & data foundations"
+      },
+      "tags": [
+        "ML",
+        "Data",
+        "Vectors"
+      ],
+      "project": {
+        "vi": "Báo cáo baseline phân loại ticket",
+        "en": "Ticket classification baseline report"
+      },
+      "icon": "spark"
+    },
+    {
+      "slug": "python",
+      "number": 2,
+      "title": {
+        "vi": "Python & Backend",
+        "en": "Python & Backend"
+      },
+      "tags": [
+        "Python",
+        "FastAPI",
+        "SQL"
+      ],
+      "project": {
+        "vi": "API streaming có kiểm thử",
+        "en": "Tested streaming API"
+      },
+      "icon": "code"
+    },
+    {
+      "slug": "machine-learning",
+      "number": 3,
+      "title": {
+        "vi": "Machine Learning",
+        "en": "Machine Learning"
+      },
+      "tags": [
+        "NumPy",
+        "scikit-learn",
+        "Metrics"
+      ],
+      "project": {
+        "vi": "Classifier có pipeline và held-out evaluation",
+        "en": "A classifier with preprocessing and held-out evaluation"
+      },
+      "icon": "chart"
+    },
+    {
+      "slug": "deep-learning",
+      "number": 4,
+      "title": {
+        "vi": "Deep Learning",
+        "en": "Deep Learning"
+      },
+      "tags": [
+        "PyTorch",
+        "Training",
+        "Inference"
+      ],
+      "project": {
+        "vi": "Training loop và model artifact có thể load lại",
+        "en": "A training loop and reloadable model artifact"
+      },
+      "icon": "brain"
+    },
+    {
+      "slug": "llm",
+      "number": 5,
+      "title": {
+        "vi": "LLM Engineering",
+        "en": "LLM Engineering"
+      },
+      "tags": [
+        "Prompts",
+        "Schemas",
+        "Tools"
+      ],
+      "project": {
+        "vi": "Trợ lý phân loại và xử lý ticket",
+        "en": "Ticket triage assistant"
+      },
+      "icon": "globe"
+    },
+    {
+      "slug": "rag",
+      "number": 6,
+      "title": {
+        "vi": "RAG & Knowledge Systems",
+        "en": "RAG & Knowledge Systems"
+      },
+      "tags": [
+        "Embeddings",
+        "Search",
+        "Citations"
+      ],
+      "project": {
+        "vi": "Trợ lý hỏi đáp tài liệu có trích dẫn",
+        "en": "Document assistant with citations"
+      },
+      "icon": "database"
+    },
+    {
+      "slug": "agents",
+      "number": 7,
+      "title": {
+        "vi": "Agents & AI Workflows",
+        "en": "Agents & AI Workflows"
+      },
+      "tags": [
+        "Workflows",
+        "MCP",
+        "UI"
+      ],
+      "project": {
+        "vi": "Trợ lý tác vụ có bước phê duyệt",
+        "en": "Task assistant with approval steps"
+      },
+      "icon": "agent"
+    },
+    {
+      "slug": "cloud-systems",
+      "number": 8,
+      "title": {
+        "vi": "Cloud & System Design",
+        "en": "Cloud & System Design"
+      },
+      "tags": [
+        "Cloud",
+        "Architecture",
+        "IAM"
+      ],
+      "project": {
+        "vi": "Architecture decision và capacity/recovery plan",
+        "en": "Architecture decisions and capacity/recovery plans"
+      },
+      "icon": "cloud"
+    },
+    {
+      "slug": "production",
+      "number": 9,
+      "title": {
+        "vi": "Evals & Production",
+        "en": "Evals & Production"
+      },
+      "tags": [
+        "Evals",
+        "Tracing",
+        "Deploy"
+      ],
+      "project": {
+        "vi": "Capstone triển khai thực tế",
+        "en": "Deployed capstone project"
+      },
+      "icon": "layers"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "f1",
+      "slug": "ai-landscape",
+      "phase": "foundations",
+      "order": 1,
+      "title": {
+        "vi": "AI Engineer làm gì?",
+        "en": "What does an AI Engineer do?"
+      }
+    },
+    {
+      "id": "f-framing",
+      "slug": "problem-framing",
+      "phase": "foundations",
+      "order": 2,
+      "title": {
+        "vi": "Từ bài toán doanh nghiệp đến AI task",
+        "en": "From business problems to AI tasks"
+      }
+    },
+    {
+      "id": "f2",
+      "slug": "probability-vectors",
+      "phase": "foundations",
+      "order": 3,
+      "title": {
+        "vi": "Xác suất, vector & độ tương đồng",
+        "en": "Probability, vectors & similarity"
+      }
+    },
+    {
+      "id": "f-supervised",
+      "slug": "supervised-learning",
+      "phase": "foundations",
+      "order": 4,
+      "title": {
+        "vi": "Supervised learning: features, labels & training",
+        "en": "Supervised learning: features, labels & training"
+      }
+    },
+    {
+      "id": "f-neural",
+      "slug": "neural-networks-training",
+      "phase": "foundations",
+      "order": 5,
+      "title": {
+        "vi": "Neural networks, loss & gradient descent",
+        "en": "Neural networks, loss & gradient descent"
+      }
+    },
+    {
+      "id": "f3",
+      "slug": "data-baselines",
+      "phase": "foundations",
+      "order": 6,
+      "title": {
+        "vi": "Dữ liệu, baseline & data leakage",
+        "en": "Data, baselines & leakage"
+      }
+    },
+    {
+      "id": "f4",
+      "slug": "model-decisions",
+      "phase": "foundations",
+      "order": 7,
+      "title": {
+        "vi": "Chọn mô hình & phạm vi học",
+        "en": "Model selection & learning scope"
+      }
+    },
+    {
+      "id": "py-intro",
+      "slug": "python-first-program",
+      "phase": "python",
+      "order": 1,
+      "title": {
+        "vi": "Python là gì? Setup & chương trình đầu tiên",
+        "en": "What is Python? Setup & your first program"
+      }
+    },
+    {
+      "id": "py-values",
+      "slug": "variables-types",
+      "phase": "python",
+      "order": 2,
+      "title": {
+        "vi": "Variables, types & strings",
+        "en": "Variables, types & strings"
+      }
+    },
+    {
+      "id": "py-collections",
+      "slug": "lists-dicts-sets",
+      "phase": "python",
+      "order": 3,
+      "title": {
+        "vi": "Lists, dictionaries & sets",
+        "en": "Lists, dictionaries & sets"
+      }
+    },
+    {
+      "id": "py-control",
+      "slug": "control-flow-functions",
+      "phase": "python",
+      "order": 4,
+      "title": {
+        "vi": "Control flow & functions",
+        "en": "Control flow & functions"
+      }
+    },
+    {
+      "id": "py-files",
+      "slug": "files-json-exceptions",
+      "phase": "python",
+      "order": 5,
+      "title": {
+        "vi": "Files, JSON & exceptions",
+        "en": "Files, JSON & exceptions"
+      }
+    },
+    {
+      "id": "py-oop",
+      "phase": "python",
+      "slug": "oop-classes-objects",
+      "order": 6,
+      "title": {
+        "vi": "OOP: classes, objects & encapsulation",
+        "en": "OOP: classes, objects & encapsulation"
+      }
+    },
+    {
+      "id": "py-design",
+      "phase": "python",
+      "slug": "oop-composition-protocols",
+      "order": 7,
+      "title": {
+        "vi": "OOP: inheritance, composition & dependency injection",
+        "en": "OOP: inheritance, composition & dependency injection"
+      }
+    },
+    {
+      "id": "py-http",
+      "slug": "http-json-rest",
+      "phase": "python",
+      "order": 8,
+      "title": {
+        "vi": "HTTP, JSON & REST trước AI APIs",
+        "en": "HTTP, JSON & REST before AI APIs"
+      }
+    },
+    {
+      "id": "py-fastapi",
+      "slug": "fastapi-first-api",
+      "phase": "python",
+      "order": 9,
+      "title": {
+        "vi": "FastAPI căn bản: routes, schema & validation",
+        "en": "FastAPI basics: routes, schemas & validation"
+      }
+    },
+    {
+      "id": "py-sql",
+      "slug": "sql-relational-basics",
+      "phase": "python",
+      "order": 10,
+      "title": {
+        "vi": "SQL căn bản & relational data",
+        "en": "SQL basics & relational data"
+      }
+    },
+    {
+      "id": "py-async",
+      "slug": "async-await-basics",
+      "phase": "python",
+      "order": 11,
+      "title": {
+        "vi": "Async, await & concurrency căn bản",
+        "en": "Async, await & concurrency basics"
+      }
+    },
+    {
+      "id": "p1-l1",
+      "slug": "modern-python",
+      "phase": "python",
+      "order": 12,
+      "title": {
+        "vi": "Python hiện đại cho AI",
+        "en": "Modern Python for AI"
+      }
+    },
+    {
+      "id": "p1-l2",
+      "slug": "fastapi-streaming",
+      "phase": "python",
+      "order": 13,
+      "title": {
+        "vi": "FastAPI & SSE streaming",
+        "en": "FastAPI & SSE streaming"
+      }
+    },
+    {
+      "id": "b3",
+      "slug": "sql-testing",
+      "phase": "python",
+      "order": 14,
+      "title": {
+        "vi": "SQL, kiểm thử & hợp đồng API",
+        "en": "SQL, testing & API contracts"
+      }
+    },
+    {
+      "id": "b4",
+      "slug": "reliable-services",
+      "phase": "python",
+      "order": 15,
+      "title": {
+        "vi": "Backend bền vững & xử lý lỗi",
+        "en": "Resilient services & failures"
+      }
+    },
+    {
+      "id": "ml-data",
+      "phase": "machine-learning",
+      "slug": "numpy-pandas-data",
+      "order": 1,
+      "title": {
+        "vi": "NumPy, pandas & feature preparation",
+        "en": "NumPy, pandas & feature preparation"
+      }
+    },
+    {
+      "id": "ml-regression",
+      "phase": "machine-learning",
+      "slug": "regression-baselines",
+      "order": 2,
+      "title": {
+        "vi": "Regression: linear models & forecasting pitfalls",
+        "en": "Regression: linear models & forecasting pitfalls"
+      }
+    },
+    {
+      "id": "ml-classify",
+      "phase": "machine-learning",
+      "slug": "classification-linear-trees",
+      "order": 3,
+      "title": {
+        "vi": "Classification: logistic regression, trees & ensembles",
+        "en": "Classification: logistic regression, trees & ensembles"
+      }
+    },
+    {
+      "id": "ml-pipeline",
+      "phase": "machine-learning",
+      "slug": "pipelines-cross-validation",
+      "order": 4,
+      "title": {
+        "vi": "Pipelines, cross-validation & hyperparameters",
+        "en": "Pipelines, cross-validation & hyperparameters"
+      }
+    },
+    {
+      "id": "ml-unsupervised",
+      "phase": "machine-learning",
+      "slug": "clustering-dimensionality",
+      "order": 5,
+      "title": {
+        "vi": "Unsupervised learning: clustering & PCA",
+        "en": "Unsupervised learning: clustering & PCA"
+      }
+    },
+    {
+      "id": "ml-metrics",
+      "phase": "machine-learning",
+      "slug": "thresholds-calibration",
+      "order": 6,
+      "title": {
+        "vi": "Metrics, thresholds & calibration",
+        "en": "Metrics, thresholds & calibration"
+      }
+    },
+    {
+      "id": "ml-serving",
+      "phase": "machine-learning",
+      "slug": "model-artifacts-serving",
+      "order": 7,
+      "title": {
+        "vi": "Model artifacts, inference API & drift",
+        "en": "Model artifacts, inference API & drift"
+      }
+    },
+    {
+      "id": "dl-tensors",
+      "phase": "deep-learning",
+      "slug": "tensors-shapes-devices",
+      "order": 1,
+      "title": {
+        "vi": "Tensors, shapes, broadcasting & devices",
+        "en": "Tensors, shapes, broadcasting & devices"
+      }
+    },
+    {
+      "id": "dl-autograd",
+      "phase": "deep-learning",
+      "slug": "autograd-backpropagation",
+      "order": 2,
+      "title": {
+        "vi": "Autograd, loss & backpropagation",
+        "en": "Autograd, loss & backpropagation"
+      }
+    },
+    {
+      "id": "dl-training",
+      "phase": "deep-learning",
+      "slug": "pytorch-training-loop",
+      "order": 3,
+      "title": {
+        "vi": "PyTorch: Dataset, DataLoader & training loop",
+        "en": "PyTorch: Dataset, DataLoader & training loop"
+      }
+    },
+    {
+      "id": "dl-validation",
+      "phase": "deep-learning",
+      "slug": "regularization-validation",
+      "order": 4,
+      "title": {
+        "vi": "Overfitting, regularization & experiment tracking",
+        "en": "Overfitting, regularization & experiment tracking"
+      }
+    },
+    {
+      "id": "dl-architectures",
+      "phase": "deep-learning",
+      "slug": "cnn-transformers-transfer",
+      "order": 5,
+      "title": {
+        "vi": "CNNs, sequence models, attention & transfer learning",
+        "en": "CNNs, sequence models, attention & transfer learning"
+      }
+    },
+    {
+      "id": "dl-inference",
+      "phase": "deep-learning",
+      "slug": "checkpoints-batching-inference",
+      "order": 6,
+      "title": {
+        "vi": "Checkpoints, batching & inference optimization",
+        "en": "Checkpoints, batching & inference optimization"
+      }
+    },
+    {
+      "id": "llm-basics",
+      "slug": "llm-transformer-basics",
+      "phase": "llm",
+      "order": 1,
+      "title": {
+        "vi": "LLM, tokenizer & Transformer căn bản",
+        "en": "LLMs, tokenizers & Transformer basics"
+      }
+    },
+    {
+      "id": "llm-first",
+      "slug": "first-model-request",
+      "phase": "llm",
+      "order": 2,
+      "title": {
+        "vi": "Request LLM đầu tiên từ backend",
+        "en": "Your first backend LLM request"
+      }
+    },
+    {
+      "id": "l1",
+      "slug": "prompt-context",
+      "phase": "llm",
+      "order": 3,
+      "title": {
+        "vi": "Prompt, token & context",
+        "en": "Prompts, tokens & context"
+      }
+    },
+    {
+      "id": "p1-l3",
+      "slug": "structured-output",
+      "phase": "llm",
+      "order": 4,
+      "title": {
+        "vi": "LLM API & Structured Outputs",
+        "en": "LLM APIs & structured outputs"
+      }
+    },
+    {
+      "id": "p1-l4",
+      "slug": "tool-calling",
+      "phase": "llm",
+      "order": 5,
+      "title": {
+        "vi": "Tool calling & trợ lý ticket",
+        "en": "Tool calling & ticket assistant"
+      }
+    },
+    {
+      "id": "l4",
+      "slug": "multimodal",
+      "phase": "llm",
+      "order": 6,
+      "title": {
+        "vi": "Multimodal & lựa chọn mô hình",
+        "en": "Multimodality & model tradeoffs"
+      }
+    },
+    {
+      "id": "llm-tuning",
+      "slug": "fine-tuning-decisions",
+      "phase": "llm",
+      "order": 7,
+      "title": {
+        "vi": "Fine-tuning, datasets & model adaptation",
+        "en": "Fine-tuning, datasets & model adaptation"
+      }
+    },
+    {
+      "id": "rag-basics",
+      "slug": "rag-first-principles",
+      "phase": "rag",
+      "order": 1,
+      "title": {
+        "vi": "RAG căn bản: retrieve trước, generate sau",
+        "en": "RAG basics: retrieve before generating"
+      }
+    },
+    {
+      "id": "p2-l1",
+      "slug": "embeddings",
+      "phase": "rag",
+      "order": 2,
+      "title": {
+        "vi": "Embeddings & Vector Database",
+        "en": "Embeddings & vector databases"
+      }
+    },
+    {
+      "id": "p2-l2",
+      "slug": "document-pipeline",
+      "phase": "rag",
+      "order": 3,
+      "title": {
+        "vi": "Parsing, chunking & đồng bộ",
+        "en": "Parsing, chunking & synchronization"
+      }
+    },
+    {
+      "id": "p2-l3",
+      "slug": "hybrid-search",
+      "phase": "rag",
+      "order": 4,
+      "title": {
+        "vi": "Hybrid search & reranking",
+        "en": "Hybrid search & reranking"
+      }
+    },
+    {
+      "id": "rag-metrics",
+      "slug": "retrieval-evaluation",
+      "phase": "rag",
+      "order": 5,
+      "title": {
+        "vi": "Đo retrieval: Recall@k, MRR & nDCG",
+        "en": "Retrieval evaluation: Recall@k, MRR & nDCG"
+      }
+    },
+    {
+      "id": "p2-l4",
+      "slug": "grounded-answers",
+      "phase": "rag",
+      "order": 6,
+      "title": {
+        "vi": "Grounding, citations & dự án RAG",
+        "en": "Grounding, citations & RAG project"
+      }
+    },
+    {
+      "id": "rag-service",
+      "slug": "rag-service-lifecycle",
+      "phase": "rag",
+      "order": 7,
+      "title": {
+        "vi": "RAG service: ACL, versioning & vận hành",
+        "en": "RAG service: ACLs, versioning & operations"
+      }
+    },
+    {
+      "id": "agent-basics",
+      "slug": "workflow-state-machines",
+      "phase": "agents",
+      "order": 1,
+      "title": {
+        "vi": "Workflow, state machine & orchestration căn bản",
+        "en": "Workflow, state machines & orchestration basics"
+      }
+    },
+    {
+      "id": "p3-l1",
+      "slug": "agent-workflows",
+      "phase": "agents",
+      "order": 2,
+      "title": {
+        "vi": "Thiết kế Agentic Workflows",
+        "en": "Designing agentic workflows"
+      }
+    },
+    {
+      "id": "p3-l2",
+      "slug": "mcp",
+      "phase": "agents",
+      "order": 3,
+      "title": {
+        "vi": "MCP & kết nối công cụ",
+        "en": "MCP & tool integration"
+      }
+    },
+    {
+      "id": "agent-tools",
+      "slug": "tool-permissions-safety",
+      "phase": "agents",
+      "order": 4,
+      "title": {
+        "vi": "Tool permissions, side effects & approval",
+        "en": "Tool permissions, side effects & approval"
+      }
+    },
+    {
+      "id": "p3-l3",
+      "slug": "state-memory",
+      "phase": "agents",
+      "order": 5,
+      "title": {
+        "vi": "State, memory & phê duyệt",
+        "en": "State, memory & approvals"
+      }
+    },
+    {
+      "id": "p3-l4",
+      "slug": "generative-ui",
+      "phase": "agents",
+      "order": 6,
+      "title": {
+        "vi": "Generative UI & dự án Agent",
+        "en": "Generative UI & agent project"
+      }
+    },
+    {
+      "id": "cloud-basics",
+      "phase": "cloud-systems",
+      "slug": "cloud-compute-storage",
+      "order": 1,
+      "title": {
+        "vi": "Cloud căn bản: compute, storage & managed services",
+        "en": "Cloud basics: compute, storage & managed services"
+      }
+    },
+    {
+      "id": "cloud-network",
+      "phase": "cloud-systems",
+      "slug": "networking-dns-tls",
+      "order": 2,
+      "title": {
+        "vi": "Networking: DNS, TLS, proxies & load balancing",
+        "en": "Networking: DNS, TLS, proxies & load balancing"
+      }
+    },
+    {
+      "id": "cloud-iam",
+      "phase": "cloud-systems",
+      "slug": "iam-secrets-identity",
+      "order": 3,
+      "title": {
+        "vi": "IAM, service identity & secrets",
+        "en": "IAM, service identity & secrets"
+      }
+    },
+    {
+      "id": "sa-requirements",
+      "phase": "cloud-systems",
+      "slug": "system-design-capacity",
+      "order": 4,
+      "title": {
+        "vi": "System design: requirements, capacity & latency budgets",
+        "en": "System design: requirements, capacity & latency budgets"
+      }
+    },
+    {
+      "id": "sa-data",
+      "phase": "cloud-systems",
+      "slug": "system-design-data-failures",
+      "order": 5,
+      "title": {
+        "vi": "System design: databases, caches, queues & consistency",
+        "en": "System design: databases, caches, queues & consistency"
+      }
+    },
+    {
+      "id": "cloud-scale",
+      "phase": "cloud-systems",
+      "slug": "scaling-serving-cpu-gpu",
+      "order": 6,
+      "title": {
+        "vi": "Scaling: stateless APIs, workers, CPU & GPU serving",
+        "en": "Scaling: stateless APIs, workers, CPU & GPU serving"
+      }
+    },
+    {
+      "id": "cloud-iac",
+      "phase": "cloud-systems",
+      "slug": "iac-environments-recovery",
+      "order": 7,
+      "title": {
+        "vi": "Infrastructure as Code, environments & recovery",
+        "en": "Infrastructure as Code, environments & recovery"
+      }
+    },
+    {
+      "id": "prod-tests",
+      "slug": "testing-ai-services",
+      "phase": "production",
+      "order": 1,
+      "title": {
+        "vi": "Testing AI services: unit, integration & fixtures",
+        "en": "Testing AI services: unit, integration & fixtures"
+      }
+    },
+    {
+      "id": "prod-docker",
+      "slug": "docker-deployment",
+      "phase": "production",
+      "order": 2,
+      "title": {
+        "vi": "Docker, configuration & deployment căn bản",
+        "en": "Docker, configuration & deployment basics"
+      }
+    },
+    {
+      "id": "prod-cicd",
+      "phase": "production",
+      "slug": "ci-cd-release-pipelines",
+      "order": 3,
+      "title": {
+        "vi": "CI/CD: build, tests, eval gates & promotion",
+        "en": "CI/CD: build, tests, eval gates & promotion"
+      }
+    },
+    {
+      "id": "p4-l1",
+      "slug": "evaluations",
+      "phase": "production",
+      "order": 4,
+      "title": {
+        "vi": "Evals & hồi quy chất lượng",
+        "en": "Evaluations & quality regression"
+      }
+    },
+    {
+      "id": "p4-l2",
+      "slug": "observability",
+      "phase": "production",
+      "order": 5,
+      "title": {
+        "vi": "Tracing & vòng lặp cải tiến",
+        "en": "Tracing & improvement loops"
+      }
+    },
+    {
+      "id": "prod-jobs",
+      "slug": "background-jobs-queues",
+      "phase": "production",
+      "order": 6,
+      "title": {
+        "vi": "Background jobs, queues & idempotency",
+        "en": "Background jobs, queues & idempotency"
+      }
+    },
+    {
+      "id": "p4-l3",
+      "slug": "security-performance",
+      "phase": "production",
+      "order": 7,
+      "title": {
+        "vi": "Chi phí, độ trễ & bảo mật",
+        "en": "Cost, latency & security"
+      }
+    },
+    {
+      "id": "prod-incidents",
+      "slug": "slo-incidents-rollbacks",
+      "phase": "production",
+      "order": 8,
+      "title": {
+        "vi": "SLOs, incidents & rollback",
+        "en": "SLOs, incidents & rollback"
+      }
+    },
+    {
+      "id": "p4-l4",
+      "slug": "capstone",
+      "phase": "production",
+      "order": 9,
+      "title": {
+        "vi": "Capstone, triển khai & portfolio",
+        "en": "Capstone, deployment & portfolio"
+      }
+    }
+  ]
+}

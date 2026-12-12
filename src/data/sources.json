@@ -1,0 +1,692 @@
+{
+  "google-intro": {
+    "id": "google-intro",
+    "title": "Google — Introduction to Machine Learning",
+    "url": "https://developers.google.com/machine-learning/intro-to-ml",
+    "kind": "course",
+    "reviewedAt": "2026-12-12",
+    "phases": [
+      "foundations"
+    ]
+  },
+  "google-embeddings": {
+    "id": "google-embeddings",
+    "title": "Google ML Crash Course — Embedding Space",
+    "url": "https://developers.google.com/machine-learning/crash-course/embeddings/embedding-space",
+    "kind": "course",
+    "reviewedAt": "2026-12-12",
+    "phases": [
+      "foundations",
+      "rag"
+    ]
+  },
+  "google-splits": {
+    "id": "google-splits",
+    "title": "Google ML Crash Course — Dividing Datasets",
+    "url": "https://developers.google.com/machine-learning/crash-course/overfitting/dividing-datasets",
+    "kind": "course",
+    "reviewedAt": "2026-12-12",
+    "phases": [
+      "foundations"
+    ]
+  },
+  "google-metrics": {
+    "id": "google-metrics",
+    "title": "Google ML Crash Course — Precision and Recall",
+    "url": "https://developers.google.com/machine-learning/crash-course/classification/accuracy-precision-recall",
+    "kind": "course",
+    "reviewedAt": "2026-12-12",
+    "phases": [
+      "foundations"
+    ]
+  },
+  "hf-llm": {
+    "id": "hf-llm",
+    "title": "Hugging Face — LLM Course",
+    "url": "https://huggingface.co/learn/llm-course/chapter1/1",
+    "kind": "course",
+    "reviewedAt": "2026-12-12",
+    "phases": [
+      "foundations",
+      "llm"
+    ]
+  },
+  "fastai": {
+    "id": "fastai",
+    "title": "fast.ai — Practical Deep Learning for Coders",
+    "url": "https://course.fast.ai/",
+    "kind": "course",
+    "reviewedAt": "2026-12-12",
+    "phases": [
+      "foundations"
+    ]
+  },
+  "fsdl": {
+    "id": "fsdl",
+    "title": "Full Stack Deep Learning — LLM Bootcamp (2023)",
+    "url": "https://fullstackdeeplearning.com/llm-bootcamp/spring-2023/",
+    "kind": "course",
+    "reviewedAt": "2026-12-12",
+    "phases": [
+      "foundations",
+      "production"
+    ]
+  },
+  "sklearn-pitfalls": {
+    "id": "sklearn-pitfalls",
+    "title": "scikit-learn — Common Pitfalls",
+    "url": "https://scikit-learn.org/stable/common_pitfalls.html",
+    "kind": "docs",
+    "reviewedAt": "2026-12-12",
+    "phases": [
+      "foundations"
+    ]
+  },
+  "python-tasks": {
+    "id": "python-tasks",
+    "title": "Python — Coroutines and Tasks",
+    "url": "https://docs.python.org/3/library/asyncio-task.html",
+    "kind": "docs",
+    "reviewedAt": "2026-12-12",
+    "phases": [
+      "python"
+    ]
+  },
+  "python-sync": {
+    "id": "python-sync",
+    "title": "Python — Synchronization Primitives",
+    "url": "https://docs.python.org/3/library/asyncio-sync.html",
+    "kind": "docs",
+    "reviewedAt": "2026-12-12",
+    "phases": [
+      "python"
+    ]
+  },
+  "uv-projects": {
+    "id": "uv-projects",
+    "title": "uv — Working on Projects",
+    "url": "https://docs.astral.sh/uv/guides/projects/",
+    "kind": "docs",
+    "reviewedAt": "2026-12-12",
+    "phases": [
+      "python"
+    ]
+  },
+  "pydantic": {
+    "id": "pydantic",
+    "title": "Pydantic — Models",
+    "url": "https://docs.pydantic.dev/latest/concepts/models/",
+    "kind": "docs",
+    "reviewedAt": "2026-12-12",
+    "phases": [
+      "python",
+      "llm"
+    ]
+  },
+  "fastapi-sse": {
+    "id": "fastapi-sse",
+    "title": "FastAPI — Server-Sent Events",
+    "url": "https://fastapi.tiangolo.com/tutorial/server-sent-events/",
+    "kind": "docs",
+    "reviewedAt": "2026-12-12",
+    "phases": [
+      "python"
+    ]
+  },
+  "mdn-sse": {
+    "id": "mdn-sse",
+    "title": "MDN — Using Server-Sent Events",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/API/Server-sent_events/Using_server-sent_events",
+    "kind": "docs",
+    "reviewedAt": "2026-12-12",
+    "phases": [
+      "python"
+    ]
+  },
+  "postgres-transactions": {
+    "id": "postgres-transactions",
+    "title": "PostgreSQL — Transactions",
+    "url": "https://www.postgresql.org/docs/current/tutorial-transactions.html",
+    "kind": "docs",
+    "reviewedAt": "2026-12-12",
+    "phases": [
+      "python"
+    ]
+  },
+  "pytest-mock": {
+    "id": "pytest-mock",
+    "title": "pytest — Monkeypatch and Mocking",
+    "url": "https://docs.pytest.org/en/stable/how-to/monkeypatch.html",
+    "kind": "docs",
+    "reviewedAt": "2026-12-12",
+    "phases": [
+      "python"
+    ]
+  },
+  "aws-retries": {
+    "id": "aws-retries",
+    "title": "AWS Builders’ Library — Timeouts, Retries, Backoff and Jitter",
+    "url": "https://aws.amazon.com/builders-library/timeouts-retries-and-backoff-with-jitter/",
+    "kind": "engineering",
+    "reviewedAt": "2026-12-12",
+    "phases": [
+      "python",
+      "production"
+    ]
+  },
+  "twelve-config": {
+    "id": "twelve-config",
+    "title": "The Twelve-Factor App — Configuration",
+    "url": "https://12factor.net/config",
+    "kind": "engineering",
+    "reviewedAt": "2026-12-12",
+    "phases": [
+      "python",
+      "production"
+    ]
+  },
+  "openai-prompt": {
+    "id": "openai-prompt",
+    "title": "OpenAI — Prompt Engineering",
+    "url": "https://developers.openai.com/api/docs/guides/prompt-engineering",
+    "kind": "docs",
+    "reviewedAt": "2026-12-12",
+    "phases": [
+      "llm"
+    ]
+  },
+  "openai-structured": {
+    "id": "openai-structured",
+    "title": "OpenAI — Structured Outputs",
+    "url": "https://developers.openai.com/api/docs/guides/structured-outputs",
+    "kind": "docs",
+    "reviewedAt": "2026-12-12",
+    "phases": [
+      "llm"
+    ]
+  },
+  "openai-tools": {
+    "id": "openai-tools",
+    "title": "OpenAI — Function Calling",
+    "url": "https://developers.openai.com/api/docs/guides/function-calling",
+    "kind": "docs",
+    "reviewedAt": "2026-12-12",
+    "phases": [
+      "llm"
+    ]
+  },
+  "openai-vision": {
+    "id": "openai-vision",
+    "title": "OpenAI — Images and Vision",
+    "url": "https://developers.openai.com/api/docs/guides/images-vision",
+    "kind": "docs",
+    "reviewedAt": "2026-12-12",
+    "phases": [
+      "llm"
+    ]
+  },
+  "openai-retrieval": {
+    "id": "openai-retrieval",
+    "title": "OpenAI — Retrieval",
+    "url": "https://developers.openai.com/api/docs/guides/retrieval",
+    "kind": "docs",
+    "reviewedAt": "2026-12-12",
+    "phases": [
+      "foundations",
+      "rag"
+    ]
+  },
+  "openai-evals": {
+    "id": "openai-evals",
+    "title": "OpenAI — Evaluation Best Practices",
+    "url": "https://developers.openai.com/api/docs/guides/evaluation-best-practices",
+    "kind": "docs",
+    "reviewedAt": "2026-12-12",
+    "phases": [
+      "rag",
+      "agents",
+      "production"
+    ]
+  },
+  "pgvector": {
+    "id": "pgvector",
+    "title": "pgvector — Official Documentation",
+    "url": "https://github.com/pgvector/pgvector",
+    "kind": "docs",
+    "reviewedAt": "2026-12-12",
+    "phases": [
+      "rag"
+    ]
+  },
+  "qdrant-hybrid": {
+    "id": "qdrant-hybrid",
+    "title": "Qdrant — Hybrid Queries",
+    "url": "https://qdrant.tech/documentation/search/hybrid-queries/",
+    "kind": "docs",
+    "reviewedAt": "2026-12-12",
+    "phases": [
+      "rag"
+    ]
+  },
+  "sbert-rerank": {
+    "id": "sbert-rerank",
+    "title": "Sentence Transformers — Retrieve and Re-Rank",
+    "url": "https://sbert.net/examples/sentence_transformer/applications/retrieve_rerank/README.html",
+    "kind": "docs",
+    "reviewedAt": "2026-12-12",
+    "phases": [
+      "rag"
+    ]
+  },
+  "docling": {
+    "id": "docling",
+    "title": "Docling — Official Project and Quickstart",
+    "url": "https://github.com/docling-project/docling",
+    "kind": "docs",
+    "reviewedAt": "2026-12-12",
+    "phases": [
+      "rag"
+    ]
+  },
+  "anthropic-agents": {
+    "id": "anthropic-agents",
+    "title": "Anthropic — Building Effective Agents (2024)",
+    "url": "https://www.anthropic.com/research/building-effective-agents",
+    "kind": "engineering",
+    "reviewedAt": "2026-12-12",
+    "phases": [
+      "agents"
+    ]
+  },
+  "hf-agents": {
+    "id": "hf-agents",
+    "title": "Hugging Face — AI Agents Course",
+    "url": "https://huggingface.co/learn/agents-course/unit0/introduction",
+    "kind": "course",
+    "reviewedAt": "2026-12-12",
+    "phases": [
+      "agents"
+    ]
+  },
+  "mcp": {
+    "id": "mcp",
+    "title": "MCP — Architecture, spec 2026-07-28",
+    "url": "https://modelcontextprotocol.io/docs/2026-07-28/learn/architecture",
+    "kind": "docs",
+    "reviewedAt": "2026-12-12",
+    "phases": [
+      "agents"
+    ]
+  },
+  "langgraph-persistence": {
+    "id": "langgraph-persistence",
+    "title": "LangGraph — Persistence",
+    "url": "https://docs.langchain.com/oss/python/langgraph/persistence",
+    "kind": "docs",
+    "reviewedAt": "2026-12-12",
+    "phases": [
+      "agents"
+    ]
+  },
+  "langgraph-interrupts": {
+    "id": "langgraph-interrupts",
+    "title": "LangGraph — Interrupts",
+    "url": "https://docs.langchain.com/oss/python/langgraph/interrupts",
+    "kind": "docs",
+    "reviewedAt": "2026-12-12",
+    "phases": [
+      "agents"
+    ]
+  },
+  "ai-sdk-ui": {
+    "id": "ai-sdk-ui",
+    "title": "AI SDK — Generative User Interfaces",
+    "url": "https://ai-sdk.dev/docs/ai-sdk-ui/generative-user-interfaces",
+    "kind": "docs",
+    "reviewedAt": "2026-12-12",
+    "phases": [
+      "agents"
+    ]
+  },
+  "react-lists": {
+    "id": "react-lists",
+    "title": "React — Rendering Lists",
+    "url": "https://react.dev/learn/rendering-lists",
+    "kind": "docs",
+    "reviewedAt": "2026-12-12",
+    "phases": [
+      "agents"
+    ]
+  },
+  "otel-traces": {
+    "id": "otel-traces",
+    "title": "OpenTelemetry — Traces",
+    "url": "https://opentelemetry.io/docs/concepts/signals/traces/",
+    "kind": "docs",
+    "reviewedAt": "2026-12-12",
+    "phases": [
+      "production"
+    ]
+  },
+  "owasp": {
+    "id": "owasp",
+    "title": "OWASP — Top 10 for LLM Applications (2025)",
+    "url": "https://genai.owasp.org/llm-top-10/",
+    "kind": "engineering",
+    "reviewedAt": "2026-12-12",
+    "phases": [
+      "llm",
+      "production"
+    ]
+  },
+  "docker-multistage": {
+    "id": "docker-multistage",
+    "title": "Docker Learn — Multi-Stage Builds",
+    "url": "https://docs.docker.com/get-started/docker-concepts/building-images/multi-stage-builds/",
+    "kind": "docs",
+    "reviewedAt": "2026-12-12",
+    "phases": [
+      "production"
+    ]
+  },
+  "python-intro": {
+    "id": "python-intro",
+    "title": "Python — Introduction",
+    "url": "https://docs.python.org/3/tutorial/introduction.html",
+    "kind": "docs",
+    "reviewedAt": "2026-12-12",
+    "phases": [
+      "python"
+    ]
+  },
+  "python-control": {
+    "id": "python-control",
+    "title": "Python — Control flow and functions",
+    "url": "https://docs.python.org/3/tutorial/controlflow.html",
+    "kind": "docs",
+    "reviewedAt": "2026-12-12",
+    "phases": [
+      "python"
+    ]
+  },
+  "python-data": {
+    "id": "python-data",
+    "title": "Python — Data structures",
+    "url": "https://docs.python.org/3/tutorial/datastructures.html",
+    "kind": "docs",
+    "reviewedAt": "2026-12-12",
+    "phases": [
+      "python"
+    ]
+  },
+  "python-errors": {
+    "id": "python-errors",
+    "title": "Python — Exceptions",
+    "url": "https://docs.python.org/3/tutorial/errors.html",
+    "kind": "docs",
+    "reviewedAt": "2026-12-12",
+    "phases": [
+      "python"
+    ]
+  },
+  "python-io": {
+    "id": "python-io",
+    "title": "Python — Input and output",
+    "url": "https://docs.python.org/3/tutorial/inputoutput.html",
+    "kind": "docs",
+    "reviewedAt": "2026-12-12",
+    "phases": [
+      "python"
+    ]
+  },
+  "fastapi-intro": {
+    "id": "fastapi-intro",
+    "title": "FastAPI — Tutorial",
+    "url": "https://fastapi.tiangolo.com/tutorial/",
+    "kind": "docs",
+    "reviewedAt": "2026-12-12",
+    "phases": [
+      "python"
+    ]
+  },
+  "postgres-intro": {
+    "id": "postgres-intro",
+    "title": "PostgreSQL — SQL tutorial",
+    "url": "https://www.postgresql.org/docs/current/tutorial.html",
+    "kind": "docs",
+    "reviewedAt": "2026-12-12",
+    "phases": [
+      "python"
+    ]
+  },
+  "sklearn-start": {
+    "id": "sklearn-start",
+    "title": "scikit-learn — Getting started",
+    "url": "https://scikit-learn.org/stable/getting_started.html",
+    "kind": "docs",
+    "reviewedAt": "2026-12-12",
+    "phases": [
+      "foundations"
+    ]
+  },
+  "openai-text": {
+    "id": "openai-text",
+    "title": "OpenAI — Text generation",
+    "url": "https://developers.openai.com/api/docs/guides/text",
+    "kind": "docs",
+    "reviewedAt": "2026-12-12",
+    "phases": [
+      "llm"
+    ]
+  },
+  "model-optimization": {
+    "id": "model-optimization",
+    "title": "OpenAI — Model optimization",
+    "url": "https://developers.openai.com/api/docs/guides/model-optimization",
+    "kind": "docs",
+    "reviewedAt": "2026-12-12",
+    "phases": [
+      "llm"
+    ]
+  },
+  "docker-start": {
+    "id": "docker-start",
+    "title": "Docker — Get started",
+    "url": "https://docs.docker.com/get-started/",
+    "kind": "docs",
+    "reviewedAt": "2026-12-12",
+    "phases": [
+      "production"
+    ]
+  },
+  "sbert-evaluation": {
+    "id": "sbert-evaluation",
+    "title": "Sentence Transformers — Retrieval evaluation",
+    "url": "https://www.sbert.net/docs/package_reference/sentence_transformer/evaluation.html",
+    "kind": "docs",
+    "reviewedAt": "2026-12-12",
+    "phases": [
+      "rag"
+    ]
+  },
+  "python-classes": {
+    "id": "python-classes",
+    "title": "Python — Classes",
+    "url": "https://docs.python.org/3/tutorial/classes.html",
+    "kind": "docs",
+    "reviewedAt": "2026-12-13",
+    "phases": [
+      "python"
+    ]
+  },
+  "python-dataclasses": {
+    "id": "python-dataclasses",
+    "title": "Python — dataclasses",
+    "url": "https://docs.python.org/3/library/dataclasses.html",
+    "kind": "docs",
+    "reviewedAt": "2026-12-13",
+    "phases": [
+      "python"
+    ]
+  },
+  "numpy-basics": {
+    "id": "numpy-basics",
+    "title": "NumPy — Absolute basics",
+    "url": "https://numpy.org/doc/stable/user/absolute_beginners.html",
+    "kind": "docs",
+    "reviewedAt": "2026-12-13",
+    "phases": [
+      "machine-learning"
+    ]
+  },
+  "pandas-intro": {
+    "id": "pandas-intro",
+    "title": "pandas — Introductory tutorials",
+    "url": "https://pandas.pydata.org/docs/getting_started/intro_tutorials/index.html",
+    "kind": "docs",
+    "reviewedAt": "2026-12-13",
+    "phases": [
+      "machine-learning"
+    ]
+  },
+  "sklearn-pipelines": {
+    "id": "sklearn-pipelines",
+    "title": "scikit-learn — Pipelines",
+    "url": "https://scikit-learn.org/stable/modules/compose.html",
+    "kind": "docs",
+    "reviewedAt": "2026-12-13",
+    "phases": [
+      "machine-learning"
+    ]
+  },
+  "sklearn-supervised": {
+    "id": "sklearn-supervised",
+    "title": "scikit-learn — Supervised learning",
+    "url": "https://scikit-learn.org/stable/supervised_learning.html",
+    "kind": "docs",
+    "reviewedAt": "2026-12-13",
+    "phases": [
+      "machine-learning"
+    ]
+  },
+  "sklearn-unsupervised": {
+    "id": "sklearn-unsupervised",
+    "title": "scikit-learn — Unsupervised learning",
+    "url": "https://scikit-learn.org/stable/unsupervised_learning.html",
+    "kind": "docs",
+    "reviewedAt": "2026-12-13",
+    "phases": [
+      "machine-learning"
+    ]
+  },
+  "sklearn-validation": {
+    "id": "sklearn-validation",
+    "title": "scikit-learn — Cross-validation",
+    "url": "https://scikit-learn.org/stable/modules/cross_validation.html",
+    "kind": "docs",
+    "reviewedAt": "2026-12-13",
+    "phases": [
+      "machine-learning"
+    ]
+  },
+  "sklearn-persistence": {
+    "id": "sklearn-persistence",
+    "title": "scikit-learn — Model persistence",
+    "url": "https://scikit-learn.org/stable/model_persistence.html",
+    "kind": "docs",
+    "reviewedAt": "2026-12-13",
+    "phases": [
+      "machine-learning"
+    ]
+  },
+  "torch-basics": {
+    "id": "torch-basics",
+    "title": "PyTorch — Learn the basics",
+    "url": "https://docs.pytorch.org/tutorials/beginner/basics/intro.html",
+    "kind": "docs",
+    "reviewedAt": "2026-12-13",
+    "phases": [
+      "deep-learning"
+    ]
+  },
+  "torch-training": {
+    "id": "torch-training",
+    "title": "PyTorch — Optimizing model parameters",
+    "url": "https://docs.pytorch.org/tutorials/beginner/basics/optimization_tutorial.html",
+    "kind": "docs",
+    "reviewedAt": "2026-12-13",
+    "phases": [
+      "deep-learning"
+    ]
+  },
+  "torch-save": {
+    "id": "torch-save",
+    "title": "PyTorch — Saving and loading models",
+    "url": "https://docs.pytorch.org/tutorials/beginner/basics/saveloadrun_tutorial.html",
+    "kind": "docs",
+    "reviewedAt": "2026-12-13",
+    "phases": [
+      "deep-learning"
+    ]
+  },
+  "torch-transfer": {
+    "id": "torch-transfer",
+    "title": "PyTorch — Transfer learning",
+    "url": "https://docs.pytorch.org/tutorials/beginner/transfer_learning_tutorial.html",
+    "kind": "docs",
+    "reviewedAt": "2026-12-13",
+    "phases": [
+      "deep-learning"
+    ]
+  },
+  "aws-architecture": {
+    "id": "aws-architecture",
+    "title": "AWS — Well-Architected Framework",
+    "url": "https://docs.aws.amazon.com/wellarchitected/latest/framework/framework.html",
+    "kind": "docs",
+    "reviewedAt": "2026-12-13",
+    "phases": [
+      "cloud-systems"
+    ]
+  },
+  "aws-iam": {
+    "id": "aws-iam",
+    "title": "AWS IAM — Best practices",
+    "url": "https://docs.aws.amazon.com/IAM/latest/UserGuide/best-practices.html",
+    "kind": "docs",
+    "reviewedAt": "2026-12-13",
+    "phases": [
+      "cloud-systems"
+    ]
+  },
+  "azure-patterns": {
+    "id": "azure-patterns",
+    "title": "Azure — Cloud design patterns",
+    "url": "https://learn.microsoft.com/en-us/azure/architecture/patterns/",
+    "kind": "docs",
+    "reviewedAt": "2026-12-13",
+    "phases": [
+      "cloud-systems"
+    ]
+  },
+  "terraform-workflow": {
+    "id": "terraform-workflow",
+    "title": "Terraform — Core workflow",
+    "url": "https://developer.hashicorp.com/terraform/intro/core-workflow",
+    "kind": "docs",
+    "reviewedAt": "2026-12-13",
+    "phases": [
+      "cloud-systems"
+    ]
+  },
+  "github-actions": {
+    "id": "github-actions",
+    "title": "GitHub — Understanding Actions",
+    "url": "https://docs.github.com/en/actions/get-started/understand-github-actions",
+    "kind": "docs",
+    "reviewedAt": "2026-12-13",
+    "phases": [
+      "production"
+    ]
+  }
+}

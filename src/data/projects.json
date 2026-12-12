@@ -1,0 +1,513 @@
+[
+  {
+    "id": "ticket-classifier",
+    "title": {
+      "vi": "Ticket classifier: dữ liệu → model → API",
+      "en": "Ticket classifier: data → model → API"
+    },
+    "category": "ML",
+    "icon": "chart",
+    "color": 2,
+    "summary": {
+      "vi": "So rule baseline với TF-IDF + logistic regression trên fixture song ngữ có split theo nhóm. Xuất metrics/error report, phục vụ API và đóng gói Docker.",
+      "en": "Compare a rule baseline with TF-IDF/logistic regression on grouped bilingual fixtures. Export metrics/errors, serve an API, and package it with Docker."
+    },
+    "dataset": {
+      "vi": "72 ticket synthetic, 3 classes; 54 train / 18 test, group IDs không giao nhau. Không phải dữ liệu hoặc benchmark doanh nghiệp.",
+      "en": "72 synthetic tickets, 3 classes; 54 train / 18 test with disjoint group IDs. Not enterprise data or a benchmark."
+    },
+    "prerequisites": [
+      "py-oop",
+      "py-fastapi",
+      "ml-classify",
+      "ml-pipeline",
+      "ml-metrics",
+      "prod-docker"
+    ],
+    "commands": [
+      "python -m unittest discover -s tests -v",
+      "python baseline.py",
+      "python -m pip install -r requirements.txt",
+      "python train.py",
+      "python -m uvicorn api:app --port 8000"
+    ],
+    "outcomes": [
+      {
+        "vi": "Báo cáo per-class precision/recall/F1 và error cases.",
+        "en": "Per-class precision/recall/F1 and error cases."
+      },
+      {
+        "vi": "Artifact chứa vectorizer + classifier; API có needs_review và model version.",
+        "en": "A vectorizer/classifier artifact and API with review state/model version."
+      }
+    ],
+    "milestones": [
+      {
+        "id": "data",
+        "title": {
+          "vi": "Đọc dữ liệu và kiểm split",
+          "en": "Inspect data and verify splits"
+        },
+        "steps": [
+          {
+            "vi": "Mở data/tickets.csv, so labels, language và group_id.",
+            "en": "Inspect labels, language, and group_id in data/tickets.csv."
+          },
+          {
+            "vi": "Chạy tests để kiểm group train/test không overlap và IDs unique.",
+            "en": "Run tests for disjoint train/test groups and unique IDs."
+          }
+        ],
+        "expected": {
+          "vi": "Test dữ liệu pass; không fit trên test split.",
+          "en": "Data checks pass; test data is never used to fit."
+        }
+      },
+      {
+        "id": "baseline",
+        "title": {
+          "vi": "Chạy baseline và đọc errors",
+          "en": "Run the baseline and inspect errors"
+        },
+        "steps": [
+          {
+            "vi": "Chạy python baseline.py; mở reports/baseline.json và baseline-errors.json.",
+            "en": "Run python baseline.py and inspect both reports."
+          },
+          {
+            "vi": "Xem trường hợp phủ định/ambiguous thay vì chỉ nhìn accuracy.",
+            "en": "Inspect negation/ambiguous cases instead of accuracy alone."
+          }
+        ],
+        "expected": {
+          "vi": "Có confusion counts và per-class report trên 18 test rows.",
+          "en": "Confusion counts and per-class results cover eighteen test rows."
+        }
+      },
+      {
+        "id": "model",
+        "title": {
+          "vi": "Train pipeline và so cùng test set",
+          "en": "Train a pipeline and compare on the same test set"
+        },
+        "steps": [
+          {
+            "vi": "Cài requirements rồi chạy train.py. Vocabulary chỉ fit trên train.",
+            "en": "Install requirements and run train.py; vocabulary fits training only."
+          },
+          {
+            "vi": "So reports/model.json với baseline; lưu artifact manifest.",
+            "en": "Compare model/baseline reports and retain the artifact manifest."
+          }
+        ],
+        "expected": {
+          "vi": "Model artifact load lại được; report ghi rõ dữ liệu synthetic.",
+          "en": "The artifact reloads and reports identify the synthetic data."
+        }
+      },
+      {
+        "id": "serve",
+        "title": {
+          "vi": "Phục vụ API và thử lỗi input",
+          "en": "Serve an API and try invalid input"
+        },
+        "steps": [
+          {
+            "vi": "Chạy Uvicorn; thử POST /classify qua /docs với text hợp lệ và thiếu text.",
+            "en": "Start Uvicorn and POST valid/missing text via /docs."
+          },
+          {
+            "vi": "Build Docker nếu có Docker; đọc README về trusted artifact và auth chưa tích hợp.",
+            "en": "Optionally build Docker; read artifact trust/auth limitations."
+          }
+        ],
+        "expected": {
+          "vi": "API trả category/needs_review/model_version; schema lỗi nhận 422.",
+          "en": "API returns category/review/version; invalid bodies return 422."
+        }
+      }
+    ]
+  },
+  {
+    "id": "knowledge-assistant",
+    "title": {
+      "vi": "Knowledge assistant: ACL, versions & evidence",
+      "en": "Knowledge assistant: ACLs, versions & evidence"
+    },
+    "category": "RAG",
+    "icon": "database",
+    "color": 4,
+    "summary": {
+      "vi": "Xây lexical retrieval baseline trên SQLite với tenant/group filters, version và deletion. Trả evidence có ID; adapter LLM là bước tùy chọn rõ ràng.",
+      "en": "Build a SQLite lexical baseline with tenant/group filters, versions, and deletion. Return evidence IDs; optionally enable a real LLM adapter."
+    },
+    "dataset": {
+      "vi": "8 documents và 8 queries synthetic: public/HR, tenants A/B, policy cũ và tài liệu đã xóa.",
+      "en": "Eight synthetic documents and eight labeled queries spanning public/HR, tenants A/B, old and deleted sources."
+    },
+    "prerequisites": [
+      "py-sql",
+      "rag-basics",
+      "p2-l2",
+      "p2-l3",
+      "rag-metrics",
+      "rag-service"
+    ],
+    "commands": [
+      "python -m unittest discover -s tests -v",
+      "python rag.py --query \"refund policy\"",
+      "python evaluate.py"
+    ],
+    "outcomes": [
+      {
+        "vi": "Evidence không chứa tài liệu sai tenant, group, version hoặc deleted.",
+        "en": "Evidence excludes wrong tenants/groups/versions and deleted sources."
+      },
+      {
+        "vi": "Report Recall@3 và no-answer false positives; không gọi quote là generated answer.",
+        "en": "Recall@3/no-answer reports; quotes are not labeled generated answers."
+      }
+    ],
+    "milestones": [
+      {
+        "id": "corpus",
+        "title": {
+          "vi": "Đọc corpus và quyền truy cập",
+          "en": "Inspect the corpus and access scope"
+        },
+        "steps": [
+          {
+            "vi": "So documents.json với queries.json; xác định allowed IDs cho tenant A/public.",
+            "en": "Compare documents and queries, identifying allowed A/public IDs."
+          },
+          {
+            "vi": "Đọc policy version cũ/deleted để hiểu vì sao phải loại trước context.",
+            "en": "Inspect old/deleted documents and their exclusion rules."
+          }
+        ],
+        "expected": {
+          "vi": "Nêu được nguồn authority/version/ACL cho mỗi query.",
+          "en": "Identify authority/version/access for each query."
+        }
+      },
+      {
+        "id": "retrieval",
+        "title": {
+          "vi": "Chạy retrieval và kiểm evidence",
+          "en": "Run retrieval and inspect evidence"
+        },
+        "steps": [
+          {
+            "vi": "Chạy rag.py với refund, salary và deleted manual queries.",
+            "en": "Query refund, salary, and deleted manuals."
+          },
+          {
+            "vi": "Tất cả scope trong CLI là fixture; production phải lấy từ authenticated context.",
+            "en": "CLI scopes are fixtures; production derives them from authentication."
+          }
+        ],
+        "expected": {
+          "vi": "Unauthorized/deleted evidence không lọt vào context; thiếu evidence có status riêng.",
+          "en": "Unauthorized/deleted evidence stays out of context; missing evidence has an explicit state."
+        }
+      },
+      {
+        "id": "evaluate",
+        "title": {
+          "vi": "Đo retrieval và no-answer cases",
+          "en": "Measure retrieval and no-answer cases"
+        },
+        "steps": [
+          {
+            "vi": "Chạy evaluate.py, xem reports/retrieval.json và failure queries.",
+            "en": "Run evaluate.py and inspect metrics/failing queries."
+          },
+          {
+            "vi": "Không dùng fixture metrics để tuyên bố chất lượng corpus thật.",
+            "en": "Do not generalize fixture scores to real corpora."
+          }
+        ],
+        "expected": {
+          "vi": "Recall@3 và no-answer false positives được báo riêng.",
+          "en": "Recall@3 and no-answer false positives are separate."
+        }
+      },
+      {
+        "id": "extend",
+        "title": {
+          "vi": "Thêm một policy và regression case",
+          "en": "Add a policy and a regression case"
+        },
+        "steps": [
+          {
+            "vi": "Thêm version hoặc ACL mới rồi bổ sung test/query expected IDs.",
+            "en": "Add a version/access change with expected-ID tests."
+          },
+          {
+            "vi": "Adapter --generate chỉ dùng nếu chủ động cấp key; xem README về chi phí và prompt injection.",
+            "en": "Use --generate only deliberately with credentials; review costs/injection limits."
+          }
+        ],
+        "expected": {
+          "vi": "Tests vẫn chặn cross-tenant/stale/deleted evidence sau thay đổi.",
+          "en": "Isolation/staleness/deletion tests still pass after the change."
+        }
+      }
+    ]
+  },
+  {
+    "id": "approval-workflow",
+    "title": {
+      "vi": "Approval workflow: SQLite, replay & idempotency",
+      "en": "Approval workflow: SQLite, replay & idempotency"
+    },
+    "category": "Agents",
+    "icon": "agent",
+    "color": 5,
+    "summary": {
+      "vi": "Một workflow refund sandbox có proposal, approval đúng payload và execution ledger. Crash/replay không tạo hai tác động local.",
+      "en": "A sandbox refund workflow with proposals, exact-payload approval, and an execution ledger. Replays do not duplicate local effects."
+    },
+    "dataset": {
+      "vi": "Hai đơn hàng synthetic, một SQLite database local; không gửi email, chuyển tiền hay kết nối commerce API.",
+      "en": "Two synthetic orders and a local SQLite database; no email, money movement, or commerce API connection."
+    },
+    "prerequisites": [
+      "agent-basics",
+      "p1-l4",
+      "agent-tools",
+      "p3-l3",
+      "py-sql"
+    ],
+    "commands": [
+      "python -m unittest discover -s tests -v",
+      "python workflow.py demo",
+      "python workflow.py inspect"
+    ],
+    "outcomes": [
+      {
+        "vi": "State và approvals tồn tại qua restart; ledger chỉ có một entry cho cùng operation.",
+        "en": "State/approvals survive restart and each operation has one ledger entry."
+      },
+      {
+        "vi": "Payload đã đổi, actor không đúng role và tenant khác bị từ chối.",
+        "en": "Changed payloads, unauthorized roles, and other tenants are rejected."
+      }
+    ],
+    "milestones": [
+      {
+        "id": "state",
+        "title": {
+          "vi": "Chạy demo và đọc state",
+          "en": "Run the demo and inspect state"
+        },
+        "steps": [
+          {
+            "vi": "Chạy workflow.py demo trong thư mục học riêng.",
+            "en": "Run the demo in a dedicated learning directory."
+          },
+          {
+            "vi": "Mở inspect để thấy operation, approval hash và ledger.",
+            "en": "Inspect operations, approval hashes, and ledger."
+          }
+        ],
+        "expected": {
+          "vi": "Một operation executed, một ledger row dù execute lặp hai lần.",
+          "en": "One executed operation and one ledger row after two executions."
+        }
+      },
+      {
+        "id": "approval",
+        "title": {
+          "vi": "Thử payload mismatch và denial",
+          "en": "Exercise payload mismatches and denials"
+        },
+        "steps": [
+          {
+            "vi": "Chạy tests cho sai tenant, sai approver role và thay amount sau approval.",
+            "en": "Run wrong-tenant, wrong-role, and changed-amount tests."
+          },
+          {
+            "vi": "Roles/identities trong starter là fixture, không phải login thật.",
+            "en": "Starter roles/identities are fixtures, not real login."
+          }
+        ],
+        "expected": {
+          "vi": "Execution không đi qua nếu approval không khớp payload hiện tại.",
+          "en": "Execution rejects approval that no longer matches the payload."
+        }
+      },
+      {
+        "id": "replay",
+        "title": {
+          "vi": "Kiểm replay và rollback transaction",
+          "en": "Verify replay and transaction rollback"
+        },
+        "steps": [
+          {
+            "vi": "Test simulate failure sau ledger insert nhưng trước commit.",
+            "en": "Test a failure after ledger insert and before commit."
+          },
+          {
+            "vi": "Chạy lại execute, xác nhận không nhân ledger entry.",
+            "en": "Replay execution and verify no duplicate entry."
+          }
+        ],
+        "expected": {
+          "vi": "SQLite transaction rollback an toàn; external APIs vẫn cần reconciliation riêng.",
+          "en": "SQLite rollback works; external APIs still need reconciliation."
+        }
+      },
+      {
+        "id": "design",
+        "title": {
+          "vi": "Thiết kế thay fixture bằng service thật",
+          "en": "Plan real service integration"
+        },
+        "steps": [
+          {
+            "vi": "Vẽ boundary auth/session, permission, approval storage và tool execution.",
+            "en": "Map identity, permissions, approvals, and tool execution boundaries."
+          },
+          {
+            "vi": "Chỉ dùng API sandbox khi mở rộng; không tự gửi payment request.",
+            "en": "Extend against sandbox APIs only, without automatic payments."
+          }
+        ],
+        "expected": {
+          "vi": "Có integration plan và failure cases; local tests không được gọi là production certification.",
+          "en": "An integration/failure plan exists; local tests are not production certification."
+        }
+      }
+    ]
+  },
+  {
+    "id": "cloud-deployment",
+    "title": {
+      "vi": "Cloud lab: container, identity & recovery",
+      "en": "Cloud lab: containers, identity & recovery"
+    },
+    "category": "Cloud",
+    "icon": "cloud",
+    "color": 8,
+    "summary": {
+      "vi": "Chạy một container health API local, rồi theo runbook AWS App Runner để review deployment, IAM, logs, budget và cleanup.",
+      "en": "Run a local health-API container, then follow an AWS App Runner runbook covering deployment, identity, logs, budgets, and cleanup."
+    },
+    "dataset": {
+      "vi": "Không cần dữ liệu hoặc key để chạy local. Cloud steps có thể phát sinh phí và do bạn chủ động thực hiện.",
+      "en": "Local execution requires no data or keys. Cloud steps may incur charges and are performed deliberately by you."
+    },
+    "prerequisites": [
+      "cloud-basics",
+      "cloud-network",
+      "cloud-iam",
+      "sa-requirements",
+      "cloud-iac",
+      "prod-docker",
+      "prod-cicd"
+    ],
+    "commands": [
+      "python -m unittest discover -s tests -v",
+      "python app.py",
+      "docker build -t ai-learning-cloud .",
+      "docker run --rm -p 8080:8080 ai-learning-cloud"
+    ],
+    "outcomes": [
+      {
+        "vi": "GET /health trả version và request ID; logs không chứa secret.",
+        "en": "GET /health returns version/request ID without logging secrets."
+      },
+      {
+        "vi": "Runbook có service limits, identity matrix, budget và cleanup.",
+        "en": "A runbook includes limits, identity scope, budgets, and cleanup."
+      }
+    ],
+    "milestones": [
+      {
+        "id": "local",
+        "title": {
+          "vi": "Chạy service local",
+          "en": "Run locally"
+        },
+        "steps": [
+          {
+            "vi": "Chạy tests rồi app.py; mở /health và route không tồn tại.",
+            "en": "Run tests/app.py and inspect /health and a missing route."
+          },
+          {
+            "vi": "Nếu có Docker, build/run image non-root.",
+            "en": "Optionally build/run the non-root container."
+          }
+        ],
+        "expected": {
+          "vi": "/health=200, route lạ=404; port mặc định 8080.",
+          "en": "/health=200, unknown route=404; default port8080."
+        }
+      },
+      {
+        "id": "plan",
+        "title": {
+          "vi": "Review kế hoạch cloud",
+          "en": "Review the cloud plan"
+        },
+        "steps": [
+          {
+            "vi": "Đọc CLOUD_RUNBOOK.md, xác định region, owner, budgets và role scope.",
+            "en": "Read the runbook and choose region, owner, budgets, and roles."
+          },
+          {
+            "vi": "Không dùng SQLite starter làm database multi-instance production.",
+            "en": "Do not use a starter SQLite file as a multi-instance production database."
+          }
+        ],
+        "expected": {
+          "vi": "Có quyết định deploy có thể review; chưa cần tạo tài nguyên.",
+          "en": "A reviewable deployment decision exists without provisioning."
+        }
+      },
+      {
+        "id": "deploy",
+        "title": {
+          "vi": "Triển khai có chủ đích hoặc ghi nhận local-only",
+          "en": "Deploy deliberately or stay local"
+        },
+        "steps": [
+          {
+            "vi": "Nếu có tài khoản cloud, làm từng bước App Runner runbook, không tự bật provider AI.",
+            "en": "If you have a cloud account, follow App Runner steps without enabling paid AI providers."
+          },
+          {
+            "vi": "Đánh dấu bước này chỉ sau khi tự xác minh deployment; không đánh dấu chỉ vì đọc hướng dẫn.",
+            "en": "Mark this step only after verifying deployment, not merely reading."
+          }
+        ],
+        "expected": {
+          "vi": "Health endpoint public đã kiểm và access/budget policy đã review.",
+          "en": "Verify the deployed health endpoint and reviewed access/budget policy."
+        }
+      },
+      {
+        "id": "cleanup",
+        "title": {
+          "vi": "Recovery drill và cleanup",
+          "en": "Recovery drill and cleanup"
+        },
+        "steps": [
+          {
+            "vi": "Kiểm version rollback, logs và resource inventory theo runbook.",
+            "en": "Check rollback/version/logs and resource inventory."
+          },
+          {
+            "vi": "Xóa chỉ các resource lab tự tạo sau khi kiểm đúng account/region; xác minh bill inventory.",
+            "en": "Clean up only your lab resources in the correct account/region and verify the inventory."
+          }
+        ],
+        "expected": {
+          "vi": "Không còn resource lab ngoài những gì chủ động giữ; ghi được cách phục hồi version cũ.",
+          "en": "No unintended lab resources remain and previous-version recovery is documented."
+        }
+      }
+    ]
+  }
+]

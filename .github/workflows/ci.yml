@@ -1,0 +1,52 @@
+name: Application checks
+
+on:
+  pull_request:
+  push:
+    branches: [main, master]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      SITE_URL: http://localhost:3000
+      SEO_NOINDEX: 'true'
+      NEXT_TELEMETRY_DISABLED: '1'
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7
+        with:
+          node-version: '22'
+          cache: npm
+      - run: npm ci
+      - run: npm run lint
+      - run: npm test
+      - name: Check starter fixtures
+        shell: bash
+        run: |
+          set -euo pipefail
+          for project in ticket-classifier knowledge-assistant approval-workflow cloud-deployment; do
+            (cd "public/starters/$project" && python3 -m unittest discover -s tests -v)
+          done
+      - run: npm run build
+      - name: Check routes and SEO
+        shell: bash
+        run: |
+          set -euo pipefail
+          node node_modules/next/dist/bin/next start --hostname localhost > /tmp/ai-engineer-next.log 2>&1 &
+          server_pid=$!
+          trap 'kill "$server_pid" 2>/dev/null || true' EXIT
+          for attempt in $(seq 1 60); do
+            if curl --fail --silent http://localhost:3000/en > /dev/null; then break; fi
+            sleep 1
+          done
+          curl --fail --silent http://localhost:3000/en > /dev/null
+          node scripts/smoke.mjs
+          node scripts/seo-smoke.mjs

@@ -1,0 +1,375 @@
+{
+  "projects": {
+    "ticket-classifier": {
+      "url": "/downloads/ticket-classifier.zip",
+      "bytes": 9794,
+      "sha256": "2d17b0f8f296b302dadb130d7d1787bba08e935d73347c2259fbefd57f521510",
+      "files": [
+        ".dockerignore",
+        "Dockerfile",
+        "README.md",
+        "TESTED_ENVIRONMENT.md",
+        "api.py",
+        "baseline.py",
+        "data/tickets.csv",
+        "integration_test.py",
+        "metrics.py",
+        "requirements-dev.txt",
+        "requirements.txt",
+        "sample-results/baseline-errors.json",
+        "sample-results/baseline.json",
+        "sample-results/model-errors.json",
+        "sample-results/model.json",
+        "tests/test_contracts.py",
+        "train.py"
+      ]
+    },
+    "knowledge-assistant": {
+      "url": "/downloads/knowledge-assistant.zip",
+      "bytes": 5928,
+      "sha256": "5188273138b76e48f6c1080e9160f9cea01b79a9dc1574cd03745fc7f621c272",
+      "files": [
+        "README.md",
+        "data/documents.json",
+        "data/queries.json",
+        "evaluate.py",
+        "generate.py",
+        "rag.py",
+        "sample-results/retrieval.json",
+        "tests/test_boundaries.py"
+      ]
+    },
+    "approval-workflow": {
+      "url": "/downloads/approval-workflow.zip",
+      "bytes": 3292,
+      "sha256": "ede2d3cb5b990e664bfc67dda4f3a5e0061855c53ee833198b87a8254070cf77",
+      "files": [
+        "README.md",
+        "data/orders.json",
+        "tests/test_replay.py",
+        "workflow.py"
+      ]
+    },
+    "cloud-deployment": {
+      "url": "/downloads/cloud-deployment.zip",
+      "bytes": 4056,
+      "sha256": "23e385614f1d20ac19c9ec2b9146c41543797129db7c15da562194bbed9d6be9",
+      "files": [
+        ".dockerignore",
+        "CLOUD_RUNBOOK.md",
+        "Dockerfile",
+        "README.md",
+        "app.py",
+        "tests/test_health.py"
+      ]
+    }
+  },
+  "lessons": {
+    "f2": {
+      "url": "/downloads/lesson-f2.zip",
+      "bytes": 907,
+      "sha256": "1be58cad658bee0350702630fc686f5d3b5e3365b0b3536e14d0296a90c23509",
+      "examples": 1
+    },
+    "f3": {
+      "url": "/downloads/lesson-f3.zip",
+      "bytes": 819,
+      "sha256": "3ab7bd5f4a4cb915dbc6d3815f105dfe8d43f06ac6109016ed7300fa1e38ca88",
+      "examples": 1
+    },
+    "py-intro": {
+      "url": "/downloads/lesson-py-intro.zip",
+      "bytes": 688,
+      "sha256": "aa1799459f9f9234264cd5934ab904db1ecfc8550740d20739dc4d63f7cf192d",
+      "examples": 1
+    },
+    "py-values": {
+      "url": "/downloads/lesson-py-values.zip",
+      "bytes": 611,
+      "sha256": "bacc81068eba420d7b6c4d4a16f7bd098dde93d87ef04f82390901d36f5106fa",
+      "examples": 1
+    },
+    "py-collections": {
+      "url": "/downloads/lesson-py-collections.zip",
+      "bytes": 673,
+      "sha256": "483ac65af31e372ed3c74a6f7357a2f8ad650f73478b0bf6d1308974498a07f8",
+      "examples": 1
+    },
+    "py-control": {
+      "url": "/downloads/lesson-py-control.zip",
+      "bytes": 687,
+      "sha256": "9b883cb28b922357be2ca68bd63422113f99f2b60f52c0cc8a7cc16531d9767b",
+      "examples": 1
+    },
+    "py-files": {
+      "url": "/downloads/lesson-py-files.zip",
+      "bytes": 870,
+      "sha256": "418f15a67ef7417d0ac4b6a53bf93a55738cb3ceebd1fff8a050d8a9673a66e5",
+      "examples": 1
+    },
+    "py-oop": {
+      "url": "/downloads/lesson-py-oop.zip",
+      "bytes": 882,
+      "sha256": "87b2c6f098c11f22e962ce64f35b8868578a90d1f2decdcdc2a5aa73861c1f26",
+      "examples": 1
+    },
+    "py-design": {
+      "url": "/downloads/lesson-py-design.zip",
+      "bytes": 855,
+      "sha256": "86de28b3eab90cb86aa70e5fef64a3bc9b67f9bda4fcffd10688a09a6338d803",
+      "examples": 1
+    },
+    "py-http": {
+      "url": "/downloads/lesson-py-http.zip",
+      "bytes": 750,
+      "sha256": "caf4f380522bbf509e3a754b3aee1a381c118d85e86e3a348632c301a2d7d259",
+      "examples": 1
+    },
+    "py-fastapi": {
+      "url": "/downloads/lesson-py-fastapi.zip",
+      "bytes": 834,
+      "sha256": "5f1dfe8bd86272ece340b80b06e8bdf1e4e9220ab735beb436b98500da74e5e7",
+      "examples": 1
+    },
+    "py-sql": {
+      "url": "/downloads/lesson-py-sql.zip",
+      "bytes": 818,
+      "sha256": "07406185cd2105b229114aa9bdd2657b871c3bb221ea24bbfbcd8fa5039f3e93",
+      "examples": 1
+    },
+    "py-async": {
+      "url": "/downloads/lesson-py-async.zip",
+      "bytes": 722,
+      "sha256": "ed4e2d741b3c6cd3339fc5bbf66ef713c8be06f7bb47fa7a96fab4bd3a5f07a5",
+      "examples": 1
+    },
+    "p1-l1": {
+      "url": "/downloads/lesson-p1-l1.zip",
+      "bytes": 2980,
+      "sha256": "c6680fc4e9b562030963cae0be965857f3906802f9d34ec6201cbb97dcd96281",
+      "examples": 2
+    },
+    "p1-l2": {
+      "url": "/downloads/lesson-p1-l2.zip",
+      "bytes": 4209,
+      "sha256": "a20cfdc370c084938596d719f8352c7c96cba47421a4887d533d1b35883b2e79",
+      "examples": 3
+    },
+    "b3": {
+      "url": "/downloads/lesson-b3.zip",
+      "bytes": 984,
+      "sha256": "d3376ed3437f88cfa7e6e3ca2eb10f2135a49a6762f3d5ec81f61b029d473518",
+      "examples": 1
+    },
+    "b4": {
+      "url": "/downloads/lesson-b4.zip",
+      "bytes": 945,
+      "sha256": "b4bee89315dded5c558496d98a367fe7cd904f2fb2562d8ba0b73108f2290305",
+      "examples": 1
+    },
+    "ml-data": {
+      "url": "/downloads/lesson-ml-data.zip",
+      "bytes": 756,
+      "sha256": "1961e91c180b571e7ff5fec67d0102ed5e6333f0a526dfc7943783c2c5e51f57",
+      "examples": 1
+    },
+    "ml-regression": {
+      "url": "/downloads/lesson-ml-regression.zip",
+      "bytes": 837,
+      "sha256": "be7b2f63f11c06af8f1c5e064950a4a37378be735159ef294bf2c8bb4e7245b9",
+      "examples": 1
+    },
+    "ml-classify": {
+      "url": "/downloads/lesson-ml-classify.zip",
+      "bytes": 814,
+      "sha256": "0cab1cb837af390e7500d5ee22496d5f80cae538d81bd678fe474b77a397d6fd",
+      "examples": 1
+    },
+    "ml-pipeline": {
+      "url": "/downloads/lesson-ml-pipeline.zip",
+      "bytes": 851,
+      "sha256": "e06e474faf4ced35d70904621a3b3b6215cbc8e19a92848695386614bb76b44f",
+      "examples": 1
+    },
+    "ml-unsupervised": {
+      "url": "/downloads/lesson-ml-unsupervised.zip",
+      "bytes": 694,
+      "sha256": "22788cc6e2dc301aa6ac04ad536197240fa68f5cf78c6fd09079379b03e25f70",
+      "examples": 1
+    },
+    "ml-metrics": {
+      "url": "/downloads/lesson-ml-metrics.zip",
+      "bytes": 685,
+      "sha256": "b9ca30e06cb42155ed6fcbaec3b092855b67580d640d1995b00f0aca6a4b9b0d",
+      "examples": 1
+    },
+    "dl-tensors": {
+      "url": "/downloads/lesson-dl-tensors.zip",
+      "bytes": 728,
+      "sha256": "676eb219dc0ef55ab778abbc054eb70eda9f233a7d09d1ba5cccf8f6a2f388b3",
+      "examples": 1
+    },
+    "dl-autograd": {
+      "url": "/downloads/lesson-dl-autograd.zip",
+      "bytes": 718,
+      "sha256": "f311766b75d6c82bb4c3d9a2d8acaad2ec8e62b776ea49660017514001c822cd",
+      "examples": 1
+    },
+    "dl-training": {
+      "url": "/downloads/lesson-dl-training.zip",
+      "bytes": 1035,
+      "sha256": "b0746d4a92560ca83e894494d0c23faf9125d8f54370fa097481a0c7c1bc8b28",
+      "examples": 1
+    },
+    "dl-validation": {
+      "url": "/downloads/lesson-dl-validation.zip",
+      "bytes": 643,
+      "sha256": "26324689853b93cb59834b8cdfa8d11215eac6eaa1d37a762c732f69fdcb84cc",
+      "examples": 1
+    },
+    "dl-inference": {
+      "url": "/downloads/lesson-dl-inference.zip",
+      "bytes": 873,
+      "sha256": "0bf4f577813cb1890b44fd382a2058e3617ed05c4ee2126d3e4a941c8048ac2b",
+      "examples": 1
+    },
+    "llm-first": {
+      "url": "/downloads/lesson-llm-first.zip",
+      "bytes": 1228,
+      "sha256": "b165f53fbbe26883e2bc02f6b7b21a0e4f241d3c7317e7db15c409d2e9141c01",
+      "examples": 1
+    },
+    "l1": {
+      "url": "/downloads/lesson-l1.zip",
+      "bytes": 937,
+      "sha256": "1a68855cce29fd951e1f0a4bc3d0fc753d8cacba6cac34e979f38ffe3cdfcbbf",
+      "examples": 1
+    },
+    "p1-l3": {
+      "url": "/downloads/lesson-p1-l3.zip",
+      "bytes": 1529,
+      "sha256": "3efa026bf0ff21c92d7839117a88c0c955fb34eb9f5475a7378757e9386c8695",
+      "examples": 1
+    },
+    "p1-l4": {
+      "url": "/downloads/lesson-p1-l4.zip",
+      "bytes": 970,
+      "sha256": "2fa5b120ed3a5fd874daf6e73205ef80cbee1821e5d8fcf8ec41dfaaa47e6a85",
+      "examples": 1
+    },
+    "p2-l1": {
+      "url": "/downloads/lesson-p2-l1.zip",
+      "bytes": 1058,
+      "sha256": "f032645bbdb821db46d781264065f2f25ccd58b8ebe207c359d9aa7101556df1",
+      "examples": 1
+    },
+    "p2-l2": {
+      "url": "/downloads/lesson-p2-l2.zip",
+      "bytes": 949,
+      "sha256": "327a11897ce1115c8f8af709f23140aaedebe3e75e27857d61b65ae596b6fa01",
+      "examples": 1
+    },
+    "p2-l3": {
+      "url": "/downloads/lesson-p2-l3.zip",
+      "bytes": 879,
+      "sha256": "a12c201cf89cf7f998c456bfcc9613fae5958b69539e1a6800e6973306d3363b",
+      "examples": 1
+    },
+    "rag-metrics": {
+      "url": "/downloads/lesson-rag-metrics.zip",
+      "bytes": 702,
+      "sha256": "9646c4027c0c2bd6f2479c0773619ce3a762ee52c80237748244bb70d3c57063",
+      "examples": 1
+    },
+    "p2-l4": {
+      "url": "/downloads/lesson-p2-l4.zip",
+      "bytes": 982,
+      "sha256": "7c1d15c77518fb5b3336b639f7410c4987994a92f78731d7a9495823b30a0d3a",
+      "examples": 1
+    },
+    "rag-service": {
+      "url": "/downloads/lesson-rag-service.zip",
+      "bytes": 817,
+      "sha256": "e1ddcbbfc92dda265519c86c85e710f7fb744bda8f108974e99f1d4621a104ee",
+      "examples": 1
+    },
+    "agent-basics": {
+      "url": "/downloads/lesson-agent-basics.zip",
+      "bytes": 735,
+      "sha256": "5a986c0f708b17d68590b6d8e87e723d0e63c9db0e87fa9eea27b4396bd5193b",
+      "examples": 1
+    },
+    "p3-l1": {
+      "url": "/downloads/lesson-p3-l1.zip",
+      "bytes": 1200,
+      "sha256": "93f4b0855b7ded092a184b4271d4d7d26812e2fe96f54733689a213b5b30bd46",
+      "examples": 1
+    },
+    "p3-l2": {
+      "url": "/downloads/lesson-p3-l2.zip",
+      "bytes": 925,
+      "sha256": "79b80210a2c0d84a26d239da9c12cbf56db9625bac7e41bcd6bdcb3afa6bc491",
+      "examples": 1
+    },
+    "agent-tools": {
+      "url": "/downloads/lesson-agent-tools.zip",
+      "bytes": 781,
+      "sha256": "2cc4703a48658d816af5186b236d780333a20c00707e7d0de9bc6fbf5e78f091",
+      "examples": 1
+    },
+    "p3-l3": {
+      "url": "/downloads/lesson-p3-l3.zip",
+      "bytes": 1163,
+      "sha256": "68e75267362ac41961aff9d7e4bd6ddfa35b3c207fd403bd682f96d63a308db2",
+      "examples": 1
+    },
+    "p3-l4": {
+      "url": "/downloads/lesson-p3-l4.zip",
+      "bytes": 979,
+      "sha256": "bb26b53c27327253bb1b1fd650aed79bdd35f65982a0d37ae500b65bf7181429",
+      "examples": 1
+    },
+    "sa-requirements": {
+      "url": "/downloads/lesson-sa-requirements.zip",
+      "bytes": 636,
+      "sha256": "3d5bdfa18c105bc9c091e8879b17e5ea92391917b4cb13e5c51ca3e631699972",
+      "examples": 1
+    },
+    "prod-tests": {
+      "url": "/downloads/lesson-prod-tests.zip",
+      "bytes": 833,
+      "sha256": "1cb7aba3a0f5f81008d8f3767b9e93dd1e9c5fb3b13fd8633dbba044828c63c0",
+      "examples": 1
+    },
+    "prod-docker": {
+      "url": "/downloads/lesson-prod-docker.zip",
+      "bytes": 812,
+      "sha256": "a9860344a3fdf5966a53652d023c089f1838d1327ab1060c2927ed1e7ead0ce3",
+      "examples": 1
+    },
+    "prod-cicd": {
+      "url": "/downloads/lesson-prod-cicd.zip",
+      "bytes": 1729,
+      "sha256": "0f05af7a417645e06a2358d495e3ffbc8e6372e6b5a8c03de24d387652e46e48",
+      "examples": 1
+    },
+    "p4-l1": {
+      "url": "/downloads/lesson-p4-l1.zip",
+      "bytes": 861,
+      "sha256": "f333d231705c6d81d4d96a65ea57c1e86222d7bd082f004e3b796c2679f2c543",
+      "examples": 1
+    },
+    "p4-l2": {
+      "url": "/downloads/lesson-p4-l2.zip",
+      "bytes": 1221,
+      "sha256": "99ec023737b1f7bb5e02c6f5ee99812aca254ae7b1f9384eee907d41a948774c",
+      "examples": 1
+    },
+    "p4-l3": {
+      "url": "/downloads/lesson-p4-l3.zip",
+      "bytes": 933,
+      "sha256": "8fb3bc47c5af434ca9a827cc2fc1c8c78909ea3fdbf38f7107867c06b3b3a3f0",
+      "examples": 1
+    }
+  }
+}

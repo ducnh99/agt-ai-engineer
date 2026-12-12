@@ -1,0 +1,590 @@
+[
+  {
+    "id": "oop",
+    "term": "OOP",
+    "category": "Python",
+    "definition": {
+      "vi": "Tổ chức code quanh objects có state và methods bảo vệ quy tắc. Không bắt buộc mọi helper thành class.",
+      "en": "Organize state and behavior in objects with methods guarding invariants; not every helper needs a class."
+    },
+    "example": {
+      "vi": "Job đã completed không cho add_result.",
+      "en": "A completed Job rejects add_result."
+    },
+    "lessons": [
+      "py-oop"
+    ]
+  },
+  {
+    "id": "composition",
+    "term": "Composition",
+    "category": "Python",
+    "definition": {
+      "vi": "Ghép object từ collaborators thay vì dùng inheritance chỉ để reuse code.",
+      "en": "Build objects from collaborators instead of using inheritance merely for reuse."
+    },
+    "example": {
+      "vi": "KnowledgeService nhận retriever qua constructor.",
+      "en": "KnowledgeService receives a retriever through its constructor."
+    },
+    "lessons": [
+      "py-design"
+    ]
+  },
+  {
+    "id": "dependency-injection",
+    "term": "Dependency injection",
+    "category": "Python",
+    "definition": {
+      "vi": "Truyền dependency từ ngoài để thay implementation và test boundary.",
+      "en": "Supply dependencies externally to replace implementations and test boundaries."
+    },
+    "example": {
+      "vi": "Test dùng MemoryRetriever; production dùng authorized search.",
+      "en": "Tests use MemoryRetriever; production uses authorized search."
+    },
+    "lessons": [
+      "py-design"
+    ]
+  },
+  {
+    "id": "async",
+    "term": "Async / await",
+    "category": "Python",
+    "definition": {
+      "vi": "Coroutine nhường execution khi chờ I/O; không tự biến CPU work thành parallel.",
+      "en": "Coroutines yield during I/O; CPU work does not automatically become parallel."
+    },
+    "example": {
+      "vi": "Hai network waits có thể overlap, còn time.sleep block event loop.",
+      "en": "Network waits may overlap; time.sleep blocks an event loop."
+    },
+    "lessons": [
+      "py-async"
+    ]
+  },
+  {
+    "id": "schema",
+    "term": "Schema",
+    "category": "Python",
+    "definition": {
+      "vi": "Contract fields, types và constraints của dữ liệu; đúng schema chưa chắc đúng nghiệp vụ.",
+      "en": "A contract for fields/types/constraints; schema validity does not imply business correctness."
+    },
+    "example": {
+      "vi": "amount là integer nhưng vẫn cần kiểm hạn mức refund.",
+      "en": "An integer amount still needs refund-limit validation."
+    },
+    "lessons": [
+      "py-fastapi",
+      "p1-l3"
+    ]
+  },
+  {
+    "id": "idempotency",
+    "term": "Idempotency",
+    "category": "Systems",
+    "definition": {
+      "vi": "Lặp cùng operation identity không nhân tác động nghiệp vụ.",
+      "en": "Repeating one operation identity does not duplicate its business effect."
+    },
+    "example": {
+      "vi": "Execute cùng refund operation hai lần chỉ tạo một ledger row.",
+      "en": "Executing one refund operation twice produces one ledger row."
+    },
+    "lessons": [
+      "agent-tools",
+      "b4"
+    ]
+  },
+  {
+    "id": "transaction",
+    "term": "Transaction",
+    "category": "Systems",
+    "definition": {
+      "vi": "Nhóm thay đổi theo commit/rollback trong scope database hỗ trợ.",
+      "en": "Group changes under commit/rollback within a database-supported scope."
+    },
+    "example": {
+      "vi": "Insert ledger và đổi state cùng một transaction SQLite.",
+      "en": "Insert ledger and update state in one SQLite transaction."
+    },
+    "lessons": [
+      "b3",
+      "py-sql"
+    ]
+  },
+  {
+    "id": "feature",
+    "term": "Feature",
+    "category": "ML",
+    "definition": {
+      "vi": "Thông tin input model được phép biết tại thời điểm prediction.",
+      "en": "An input observable and allowed at prediction time."
+    },
+    "example": {
+      "vi": "Không dùng resolved_at để dự đoán khi ticket vừa được tạo.",
+      "en": "Do not use resolved_at to predict at ticket creation."
+    },
+    "lessons": [
+      "f-supervised",
+      "ml-data"
+    ]
+  },
+  {
+    "id": "label",
+    "term": "Label",
+    "category": "ML",
+    "definition": {
+      "vi": "Target dùng học/đánh giá, cần policy gán và kiểm chất lượng.",
+      "en": "A target for training/evaluation with a defined labeling policy."
+    },
+    "example": {
+      "vi": "Nhân viên review ticket thành refund/delivery/account.",
+      "en": "Staff review tickets into refund/delivery/account classes."
+    },
+    "lessons": [
+      "f-supervised"
+    ]
+  },
+  {
+    "id": "data-leakage",
+    "term": "Data leakage",
+    "category": "ML",
+    "definition": {
+      "vi": "Thông tin không hợp lệ từ validation/test hoặc tương lai lọt vào fit/selection.",
+      "en": "Improper test/validation/future information enters fitting or selection."
+    },
+    "example": {
+      "vi": "Fit scaler trước split làm test distribution ảnh hưởng train.",
+      "en": "Fitting a scaler before splitting leaks test distribution."
+    },
+    "lessons": [
+      "f3",
+      "ml-pipeline"
+    ]
+  },
+  {
+    "id": "baseline",
+    "term": "Baseline",
+    "category": "ML",
+    "definition": {
+      "vi": "Phương án tham chiếu đơn giản được đo trên cùng task/data.",
+      "en": "A simple reference measured under the same task and data."
+    },
+    "example": {
+      "vi": "So rules và TF-IDF trên cùng held-out tickets.",
+      "en": "Compare rules and TF-IDF on identical held-out tickets."
+    },
+    "lessons": [
+      "f-framing",
+      "ml-classify"
+    ]
+  },
+  {
+    "id": "cross-validation",
+    "term": "Cross-validation",
+    "category": "ML",
+    "definition": {
+      "vi": "Nhiều train/validation partitions để đo hoặc chọn config; splitter phải hợp group/time.",
+      "en": "Multiple partitions support evaluation/selection; splits must match groups/time."
+    },
+    "example": {
+      "vi": "Group theo customer khi các tickets cùng customer có template giống.",
+      "en": "Group by customer when tickets share templates."
+    },
+    "lessons": [
+      "ml-pipeline"
+    ]
+  },
+  {
+    "id": "precision",
+    "term": "Precision",
+    "category": "ML",
+    "definition": {
+      "vi": "TP/(TP+FP): phần predictions positive thực sự đúng.",
+      "en": "TP/(TP+FP): correctness among predicted positives."
+    },
+    "example": {
+      "vi": "10 refund predictions có8 đúng → precision0.8.",
+      "en": "Eight correct refund predictions out of ten gives0.8."
+    },
+    "lessons": [
+      "ml-metrics"
+    ]
+  },
+  {
+    "id": "recall",
+    "term": "Recall",
+    "category": "ML",
+    "definition": {
+      "vi": "TP/(TP+FN): phần positives thực tế được tìm thấy.",
+      "en": "TP/(TP+FN): coverage of actual positives."
+    },
+    "example": {
+      "vi": "Có10 refund, tìm đúng6 → recall0.6.",
+      "en": "Finding six of ten refunds gives recall0.6."
+    },
+    "lessons": [
+      "ml-metrics"
+    ]
+  },
+  {
+    "id": "calibration",
+    "term": "Calibration",
+    "category": "ML",
+    "definition": {
+      "vi": "Probabilities khớp observed frequencies trên data phù hợp; raw score không tự là confidence đáng tin.",
+      "en": "Probabilities match observed frequencies; raw scores are not automatically trustworthy confidence."
+    },
+    "example": {
+      "vi": "Nhóm score0.9 nhưng chỉ60% đúng đang overconfident.",
+      "en": "A0.9-score group with60% correctness is overconfident."
+    },
+    "lessons": [
+      "ml-metrics"
+    ]
+  },
+  {
+    "id": "overfitting",
+    "term": "Overfitting",
+    "category": "DL",
+    "definition": {
+      "vi": "Fit sát training examples nhưng kém generalization; cần phân biệt với distribution mismatch.",
+      "en": "Fit training examples too closely without generalizing; distinguish distribution mismatch."
+    },
+    "example": {
+      "vi": "Train loss giảm, validation loss tăng sau epoch8.",
+      "en": "Training loss falls while validation loss rises after epoch8."
+    },
+    "lessons": [
+      "dl-validation"
+    ]
+  },
+  {
+    "id": "tensor",
+    "term": "Tensor",
+    "category": "DL",
+    "definition": {
+      "vi": "Array nhiều chiều có dtype/device, có thể được autograd theo dõi.",
+      "en": "A multidimensional array with dtype/device and optional autograd tracking."
+    },
+    "example": {
+      "vi": "Batch32 samples×8 features có shape(32,8).",
+      "en": "Thirty-two samples with eight features have shape(32,8)."
+    },
+    "lessons": [
+      "dl-tensors"
+    ]
+  },
+  {
+    "id": "gradient",
+    "term": "Gradient",
+    "category": "DL",
+    "definition": {
+      "vi": "Đạo hàm loss theo parameters chỉ hướng thay đổi cục bộ; không tự update weights.",
+      "en": "Loss derivatives describe local sensitivity; they do not update weights themselves."
+    },
+    "example": {
+      "vi": "backward tính .grad; optimizer.step mới cập nhật parameter.",
+      "en": "backward computes .grad; optimizer.step updates parameters."
+    },
+    "lessons": [
+      "dl-autograd"
+    ]
+  },
+  {
+    "id": "checkpoint",
+    "term": "Checkpoint",
+    "category": "DL",
+    "definition": {
+      "vi": "Snapshot để khôi phục model hoặc execution; phải biết nó chứa state gì.",
+      "en": "A model/execution snapshot; identify which state it actually retains."
+    },
+    "example": {
+      "vi": "Resume training còn cần optimizer state ngoài model weights.",
+      "en": "Training resume needs optimizer state beyond model weights."
+    },
+    "lessons": [
+      "dl-inference",
+      "p3-l3"
+    ]
+  },
+  {
+    "id": "inference",
+    "term": "Inference",
+    "category": "DL",
+    "definition": {
+      "vi": "Dùng parameters/model đã có để xử lý input mới, khác training cập nhật weights.",
+      "en": "Apply an existing model to new inputs rather than training its weights."
+    },
+    "example": {
+      "vi": "API load artifact một lần rồi predict requests.",
+      "en": "An API loads an artifact once and predicts requests."
+    },
+    "lessons": [
+      "f1",
+      "ml-serving"
+    ]
+  },
+  {
+    "id": "token",
+    "term": "Token",
+    "category": "LLM",
+    "definition": {
+      "vi": "Đơn vị tokenizer xử lý; không đồng nghĩa một từ hoặc một network chunk.",
+      "en": "A tokenizer unit, not necessarily a word or a network chunk."
+    },
+    "example": {
+      "vi": "Một từ tiếng Việt có thể tạo nhiều tokens tùy model.",
+      "en": "A Vietnamese word may tokenize into several units."
+    },
+    "lessons": [
+      "llm-basics",
+      "l1"
+    ]
+  },
+  {
+    "id": "context-window",
+    "term": "Context window",
+    "category": "LLM",
+    "definition": {
+      "vi": "Giới hạn context theo model contract; instructions/history/tools/evidence cùng tiêu budget.",
+      "en": "The model-context limit; instructions, history, tools, and evidence compete for budget."
+    },
+    "example": {
+      "vi": "Dành budget cho output thay vì lấp toàn bộ input bằng history.",
+      "en": "Reserve output budget instead of filling inputs with history."
+    },
+    "lessons": [
+      "l1"
+    ]
+  },
+  {
+    "id": "embedding",
+    "term": "Embedding",
+    "category": "RAG",
+    "definition": {
+      "vi": "Vector representation học theo objective; similarity chỉ có ý nghĩa trong hệ biểu diễn tương thích.",
+      "en": "A learned vector representation; similarity requires compatible representations."
+    },
+    "example": {
+      "vi": "Không so vectors từ hai embedding models tùy ý.",
+      "en": "Do not arbitrarily compare vectors from different embedding models."
+    },
+    "lessons": [
+      "p2-l1"
+    ]
+  },
+  {
+    "id": "rag",
+    "term": "RAG",
+    "category": "RAG",
+    "definition": {
+      "vi": "Retrieve evidence rồi đưa vào generation; không update model weights.",
+      "en": "Retrieve evidence for generation without updating model weights."
+    },
+    "example": {
+      "vi": "Tìm policy v2 được phép đọc trước khi draft answer.",
+      "en": "Retrieve authorized policy v2 before drafting an answer."
+    },
+    "lessons": [
+      "rag-basics"
+    ]
+  },
+  {
+    "id": "chunking",
+    "term": "Chunking",
+    "category": "RAG",
+    "definition": {
+      "vi": "Chia source thành retrieval units, giữ cấu trúc/điều kiện và provenance.",
+      "en": "Partition sources into retrieval units while preserving conditions/provenance."
+    },
+    "example": {
+      "vi": "Giữ “unused” cùng “14 days” trong refund evidence.",
+      "en": "Keep “unused” and “14 days” together in refund evidence."
+    },
+    "lessons": [
+      "p2-l2"
+    ]
+  },
+  {
+    "id": "reranking",
+    "term": "Reranking",
+    "category": "RAG",
+    "definition": {
+      "vi": "Chấm lại candidate pool nhỏ bằng query–document signals chi tiết.",
+      "en": "Rescore a smaller candidate pool with richer query-document signals."
+    },
+    "example": {
+      "vi": "Retrieve50 rồi rerank lấy5; đo latency và Recall@k riêng.",
+      "en": "Retrieve fifty, rerank to five, and measure latency/recall separately."
+    },
+    "lessons": [
+      "p2-l3"
+    ]
+  },
+  {
+    "id": "grounding",
+    "term": "Grounding",
+    "category": "RAG",
+    "definition": {
+      "vi": "Buộc claims dựa vào evidence đã cấp, không chỉ có citation ID hợp lệ.",
+      "en": "Require evidence support for claims, not merely valid citation IDs."
+    },
+    "example": {
+      "vi": "Source tồn tại nhưng không nói refund vô điều kiện thì claim đó vẫn sai.",
+      "en": "A real source does not support an unconditional refund it never states."
+    },
+    "lessons": [
+      "p2-l4"
+    ]
+  },
+  {
+    "id": "acl",
+    "term": "ACL",
+    "category": "Systems",
+    "definition": {
+      "vi": "Access Control List mô tả ai được đọc/thao tác resource; áp dụng trước context.",
+      "en": "Access lists define resource access and must apply before context construction."
+    },
+    "example": {
+      "vi": "Tài liệu HR không được gửi model cho user public.",
+      "en": "HR documents must not reach a public user’s model context."
+    },
+    "lessons": [
+      "rag-service",
+      "cloud-iam"
+    ]
+  },
+  {
+    "id": "tool-calling",
+    "term": "Tool calling",
+    "category": "Agents",
+    "definition": {
+      "vi": "Model đề xuất tool/arguments; ứng dụng validate, authorize rồi execute.",
+      "en": "Models propose tool arguments; applications validate, authorize, and execute."
+    },
+    "example": {
+      "vi": "Tên get_order_status không tự cấp quyền đọc order tenant khác.",
+      "en": "A get_order_status proposal does not grant other-tenant access."
+    },
+    "lessons": [
+      "p1-l4"
+    ]
+  },
+  {
+    "id": "approval",
+    "term": "Approval",
+    "category": "Agents",
+    "definition": {
+      "vi": "Quyết định của actor có quyền gắn với payload/version cụ thể.",
+      "en": "An authorized decision bound to an exact payload/version."
+    },
+    "example": {
+      "vi": "Đổi amount sau khi duyệt làm approval cũ không còn hợp lệ.",
+      "en": "Changing an approved amount invalidates approval."
+    },
+    "lessons": [
+      "agent-tools",
+      "p3-l3"
+    ]
+  },
+  {
+    "id": "sse",
+    "term": "SSE",
+    "category": "Systems",
+    "definition": {
+      "vi": "Server-Sent Events định dạng stream text với event/data và blank-line boundaries.",
+      "en": "A text event-stream format with event/data and blank-line boundaries."
+    },
+    "example": {
+      "vi": "Client buffer nhiều chunks trước khi parse một message.",
+      "en": "Clients buffer chunks until a complete message arrives."
+    },
+    "lessons": [
+      "p1-l2"
+    ]
+  },
+  {
+    "id": "backpressure",
+    "term": "Backpressure",
+    "category": "Systems",
+    "definition": {
+      "vi": "Giảm/chặn admission khi downstream không theo kịp thay vì nhận vô hạn.",
+      "en": "Reduce admission when downstream cannot keep up instead of accepting unbounded work."
+    },
+    "example": {
+      "vi": "Provider429 cần rate/admission control, không chỉ thêm workers.",
+      "en": "Provider throttling calls for admission control, not just more workers."
+    },
+    "lessons": [
+      "b4",
+      "cloud-scale"
+    ]
+  },
+  {
+    "id": "slo",
+    "term": "SLO",
+    "category": "Systems",
+    "definition": {
+      "vi": "Mục tiêu cho một service indicator trong time window, không chỉ average đẹp.",
+      "en": "A target for a service indicator over a defined time window."
+    },
+    "example": {
+      "vi": "Time-to-first-useful-content và completion latency có SLO khác.",
+      "en": "First-useful-content and completion latency may need different targets."
+    },
+    "lessons": [
+      "prod-incidents"
+    ]
+  },
+  {
+    "id": "rpo-rto",
+    "term": "RPO / RTO",
+    "category": "Cloud",
+    "definition": {
+      "vi": "RPO giới hạn data loss theo thời gian; RTO là mục tiêu thời gian recovery.",
+      "en": "RPO bounds time-based data loss; RTO targets recovery duration."
+    },
+    "example": {
+      "vi": "Backup24h không đáp ứng RPO1h.",
+      "en": "Daily backups cannot meet hourly RPO."
+    },
+    "lessons": [
+      "cloud-iac"
+    ]
+  },
+  {
+    "id": "iam",
+    "term": "IAM",
+    "category": "Cloud",
+    "definition": {
+      "vi": "Identity/access management cho user/workload; cloud role không thay tenant authorization.",
+      "en": "Manage identities/access; cloud roles do not replace tenant authorization."
+    },
+    "example": {
+      "vi": "Worker đọc bucket scoped, API vẫn kiểm user thuộc tenant nào.",
+      "en": "Workers get scoped storage access; APIs still verify user tenants."
+    },
+    "lessons": [
+      "cloud-iam"
+    ]
+  },
+  {
+    "id": "ci-cd",
+    "term": "CI / CD",
+    "category": "Cloud",
+    "definition": {
+      "vi": "CI tự kiểm tích hợp; delivery/deployment kiểm soát artifact promotion/release.",
+      "en": "CI validates integration; delivery/deployment manage promotion and releases."
+    },
+    "example": {
+      "vi": "PR test không cần provider key hoặc deploy credentials.",
+      "en": "PR checks need no provider or deployment secrets."
+    },
+    "lessons": [
+      "prod-cicd"
+    ]
+  }
+]

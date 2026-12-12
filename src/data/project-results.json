@@ -1,0 +1,79 @@
+{
+  "classifier": {
+    "baseline": {
+      "synthetic_fixture": true,
+      "test_rows": 18,
+      "accuracy": 0.7777777777777778,
+      "macro_f1": 0.7833333333333333,
+      "per_class": {
+        "refund": {
+          "precision": 0.6,
+          "recall": 1,
+          "f1": 0.7499999999999999,
+          "support": 6,
+          "tp": 6,
+          "fp": 4,
+          "fn": 0
+        },
+        "delivery": {
+          "precision": 1,
+          "recall": 0.6666666666666666,
+          "f1": 0.8,
+          "support": 6,
+          "tp": 4,
+          "fp": 0,
+          "fn": 2
+        },
+        "account": {
+          "precision": 1,
+          "recall": 0.6666666666666666,
+          "f1": 0.8,
+          "support": 6,
+          "tp": 4,
+          "fp": 0,
+          "fn": 2
+        }
+      }
+    },
+    "model": {
+      "synthetic_fixture": true,
+      "test_rows": 18,
+      "accuracy": 1,
+      "macro_f1": 1,
+      "per_class": {
+        "refund": {
+          "precision": 1,
+          "recall": 1,
+          "f1": 1,
+          "support": 6,
+          "tp": 6,
+          "fp": 0,
+          "fn": 0
+        },
+        "delivery": {
+          "precision": 1,
+          "recall": 1,
+          "f1": 1,
+          "support": 6,
+          "tp": 6,
+          "fp": 0,
+          "fn": 0
+        },
+        "account": {
+          "precision": 1,
+          "recall": 1,
+          "f1": 1,
+          "support": 6,
+          "tp": 6,
+          "fp": 0,
+          "fn": 0
+        }
+      }
+    }
+  },
+  "retrieval": {
+    "mean_recall_at_3": 1,
+    "no_answer_cases": 3,
+    "no_answer_false_positives": 0
+  }
+}

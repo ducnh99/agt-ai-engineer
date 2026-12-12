@@ -1,0 +1,88 @@
+[
+  {
+    "id": "thresholds",
+    "title": {
+      "vi": "Threshold & confusion matrix",
+      "en": "Threshold & confusion matrix"
+    },
+    "color": 2,
+    "icon": "chart",
+    "lessons": [
+      "ml-metrics",
+      "f3"
+    ],
+    "description": {
+      "vi": "Thay threshold, xem TP/FP/FN/TN, precision, recall và predicted-positive rate trên cùng fixture.",
+      "en": "Move the threshold and inspect confusion counts, precision, recall, and review coverage on the same fixture."
+    }
+  },
+  {
+    "id": "vectors",
+    "title": {
+      "vi": "Vector similarity",
+      "en": "Vector similarity"
+    },
+    "color": 4,
+    "icon": "database",
+    "lessons": [
+      "f2",
+      "p2-l1"
+    ],
+    "description": {
+      "vi": "Thay vector query và so góc, cosine, khoảng cách cùng ranking. Score không phải xác suất đúng.",
+      "en": "Adjust a query vector and compare angles, cosine, distances, and rankings. Scores are not correctness probabilities."
+    }
+  },
+  {
+    "id": "learning-curves",
+    "title": {
+      "vi": "Learning curves & early stopping",
+      "en": "Learning curves & early stopping"
+    },
+    "color": 5,
+    "icon": "brain",
+    "lessons": [
+      "dl-validation",
+      "dl-training"
+    ],
+    "description": {
+      "vi": "Đọc curves synthetic underfit/overfit và chọn checkpoint theo validation, không theo test.",
+      "en": "Inspect synthetic underfit/overfit curves and select checkpoints by validation, not test performance."
+    }
+  },
+  {
+    "id": "capacity-cost",
+    "title": {
+      "vi": "Capacity, latency & cost budget",
+      "en": "Capacity, latency & cost budget"
+    },
+    "color": 8,
+    "icon": "cloud",
+    "lessons": [
+      "sa-requirements",
+      "p4-l3"
+    ],
+    "description": {
+      "vi": "Đổi traffic, duration, tokens và đơn giá giả định để xem concurrency và cost estimate.",
+      "en": "Change traffic, duration, tokens, and assumed unit rates to inspect concurrency and cost estimates."
+    }
+  },
+  {
+    "id": "python",
+    "title": {
+      "vi": "Python playground",
+      "en": "Python playground"
+    },
+    "color": 1,
+    "icon": "code",
+    "lessons": [
+      "py-intro",
+      "py-control",
+      "py-oop"
+    ],
+    "description": {
+      "vi": "Chạy core Python trong Web Worker, xem stdout/lỗi và dừng code. Runtime chỉ tải khi bấm Run.",
+      "en": "Run core Python in a Web Worker, inspect output/errors, and stop execution. The runtime loads only when you run code."
+    }
+  }
+]

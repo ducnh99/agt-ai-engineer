@@ -1,0 +1,70 @@
+{
+  "synthetic_fixture": true,
+  "mean_recall_at_3": 1.0,
+  "no_answer_cases": 3,
+  "no_answer_false_positives": 0,
+  "cases": [
+    {
+      "query": "refund policy",
+      "relevant": [
+        "A-refund-v2"
+      ],
+      "retrieved": [
+        "A-refund-v2",
+        "A-leave-v1"
+      ]
+    },
+    {
+      "query": "return unused",
+      "relevant": [
+        "A-refund-v2"
+      ],
+      "retrieved": [
+        "A-refund-v2"
+      ]
+    },
+    {
+      "query": "delivery tracking",
+      "relevant": [
+        "A-delivery-v2"
+      ],
+      "retrieved": [
+        "A-delivery-v2"
+      ]
+    },
+    {
+      "query": "password reset",
+      "relevant": [
+        "A-account-v1"
+      ],
+      "retrieved": [
+        "A-account-v1"
+      ]
+    },
+    {
+      "query": "salary confidential",
+      "relevant": [],
+      "retrieved": []
+    },
+    {
+      "query": "E104",
+      "relevant": [],
+      "retrieved": []
+    },
+    {
+      "query": "tenantb secret",
+      "relevant": [],
+      "retrieved": []
+    },
+    {
+      "query": "leave policy",
+      "relevant": [
+        "A-leave-v1"
+      ],
+      "retrieved": [
+        "A-leave-v1",
+        "A-refund-v2"
+      ]
+    }
+  ]
+}

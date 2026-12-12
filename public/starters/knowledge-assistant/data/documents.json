@@ -1,0 +1,82 @@
+[
+  {
+    "id": "A-refund-v2",
+    "source": "refund",
+    "tenant": "A",
+    "group": "public",
+    "version": 2,
+    "active": true,
+    "deleted": false,
+    "text": "Refund policy: unused items may be returned within 14 days with proof of purchase. Hoàn tiền: hàng chưa dùng trong 14 ngày, cần hóa đơn."
+  },
+  {
+    "id": "A-delivery-v2",
+    "source": "delivery",
+    "tenant": "A",
+    "group": "public",
+    "version": 2,
+    "active": true,
+    "deleted": false,
+    "text": "Delivery tracking: ask for an order ID. An estimate is not a guaranteed date. Theo dõi giao hàng cần mã đơn."
+  },
+  {
+    "id": "A-account-v1",
+    "source": "account",
+    "tenant": "A",
+    "group": "public",
+    "version": 1,
+    "active": true,
+    "deleted": false,
+    "text": "Password reset: use the reset link sent to your verified email. Đặt lại mật khẩu bằng email đã xác minh."
+  },
+  {
+    "id": "A-salary-v1",
+    "source": "salary",
+    "tenant": "A",
+    "group": "hr",
+    "version": 1,
+    "active": true,
+    "deleted": false,
+    "text": "Confidential salary bands are visible only to HR. Lương chỉ dành cho HR."
+  },
+  {
+    "id": "B-secret-v1",
+    "source": "tenantb",
+    "tenant": "B",
+    "group": "public",
+    "version": 1,
+    "active": true,
+    "deleted": false,
+    "text": "TenantB secret policy: VIP refunds have different conditions."
+  },
+  {
+    "id": "A-refund-v1",
+    "source": "refund",
+    "tenant": "A",
+    "group": "public",
+    "version": 1,
+    "active": false,
+    "deleted": false,
+    "text": "Old refund policy allowed returns for 30 days."
+  },
+  {
+    "id": "A-E104-v1",
+    "source": "manual",
+    "tenant": "A",
+    "group": "public",
+    "version": 1,
+    "active": true,
+    "deleted": true,
+    "text": "Deleted E104 manual: restart the legacy terminal."
+  },
+  {
+    "id": "A-leave-v1",
+    "source": "leave",
+    "tenant": "A",
+    "group": "public",
+    "version": 1,
+    "active": true,
+    "deleted": false,
+    "text": "Leave policy: submit leave requests through the HR portal. Nghỉ phép gửi qua cổng HR."
+  }
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "id": "test-delivery-0-0",
+    "group_id": "test-delivery-0",
+    "language": "en",
+    "split": "test",
+    "text": "I do not need a refund, just track my parcel",
+    "label": "delivery",
+    "predicted": "refund"
+  },
+  {
+    "id": "test-delivery-0-1",
+    "group_id": "test-delivery-0",
+    "language": "vi",
+    "split": "test",
+    "text": "Tôi không cần hoàn tiền, chỉ muốn theo dõi đơn hàng",
+    "label": "delivery",
+    "predicted": "refund"
+  },
+  {
+    "id": "test-account-2-0",
+    "group_id": "test-account-2",
+    "language": "en",
+    "split": "test",
+    "text": "Do not refund anything; I need to change my email",
+    "label": "account",
+    "predicted": "refund"
+  },
+  {
+    "id": "test-account-2-1",
+    "group_id": "test-account-2",
+    "language": "vi",
+    "split": "test",
+    "text": "Đừng hoàn tiền; tôi cần đổi email tài khoản",
+    "label": "account",
+    "predicted": "refund"
+  }
+]

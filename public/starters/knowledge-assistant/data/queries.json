@@ -1,0 +1,44 @@
+[
+  {
+    "query": "refund policy",
+    "relevant": [
+      "A-refund-v2"
+    ]
+  },
+  {
+    "query": "return unused",
+    "relevant": [
+      "A-refund-v2"
+    ]
+  },
+  {
+    "query": "delivery tracking",
+    "relevant": [
+      "A-delivery-v2"
+    ]
+  },
+  {
+    "query": "password reset",
+    "relevant": [
+      "A-account-v1"
+    ]
+  },
+  {
+    "query": "salary confidential",
+    "relevant": []
+  },
+  {
+    "query": "E104",
+    "relevant": []
+  },
+  {
+    "query": "tenantb secret",
+    "relevant": []
+  },
+  {
+    "query": "leave policy",
+    "relevant": [
+      "A-leave-v1"
+    ]
+  }
+]

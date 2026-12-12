@@ -1,0 +1,73 @@
+id,group_id,language,split,text,label
+train-refund-0-0,train-refund-0,en,train,"Please refund my payment",refund
+train-refund-0-1,train-refund-0,vi,train,"Tôi muốn hoàn tiền thanh toán",refund
+train-refund-1-0,train-refund-1,en,train,"I want to return an unused item",refund
+train-refund-1-1,train-refund-1,vi,train,"Tôi muốn trả hàng chưa dùng",refund
+train-refund-2-0,train-refund-2,en,train,"The refund has not arrived",refund
+train-refund-2-1,train-refund-2,vi,train,"Tôi chưa nhận hoàn tiền",refund
+train-refund-3-0,train-refund-3,en,train,"Refund this duplicate charge",refund
+train-refund-3-1,train-refund-3,vi,train,"Hoàn tiền khoản bị tính hai lần",refund
+train-refund-4-0,train-refund-4,en,train,"How do I return item",refund
+train-refund-4-1,train-refund-4,vi,train,"Cách trả hàng như thế nào",refund
+train-refund-5-0,train-refund-5,en,train,"I need a refund receipt",refund
+train-refund-5-1,train-refund-5,vi,train,"Tôi cần biên nhận hoàn tiền",refund
+train-refund-6-0,train-refund-6,en,train,"Request refund for damaged item",refund
+train-refund-6-1,train-refund-6,vi,train,"Yêu cầu hoàn tiền hàng hỏng",refund
+train-refund-7-0,train-refund-7,en,train,"Can I return item today",refund
+train-refund-7-1,train-refund-7,vi,train,"Hôm nay tôi có thể trả hàng không",refund
+train-refund-8-0,train-refund-8,en,train,"Refund eligibility question",refund
+train-refund-8-1,train-refund-8,vi,train,"Hỏi điều kiện hoàn tiền",refund
+train-delivery-0-0,train-delivery-0,en,train,"Where is my parcel",delivery
+train-delivery-0-1,train-delivery-0,vi,train,"Đơn hàng của tôi ở đâu",delivery
+train-delivery-1-0,train-delivery-1,en,train,"Track my delivery",delivery
+train-delivery-1-1,train-delivery-1,vi,train,"Theo dõi giao hàng của tôi",delivery
+train-delivery-2-0,train-delivery-2,en,train,"My package is late",delivery
+train-delivery-2-1,train-delivery-2,vi,train,"Kiện hàng giao chậm",delivery
+train-delivery-3-0,train-delivery-3,en,train,"Shipping status please",delivery
+train-delivery-3-1,train-delivery-3,vi,train,"Cho tôi trạng thái vận chuyển",delivery
+train-delivery-4-0,train-delivery-4,en,train,"Delivery estimate needed",delivery
+train-delivery-4-1,train-delivery-4,vi,train,"Cần dự kiến giao hàng",delivery
+train-delivery-5-0,train-delivery-5,en,train,"The courier cannot find my house",delivery
+train-delivery-5-1,train-delivery-5,vi,train,"Người giao không tìm thấy nhà",delivery
+train-delivery-6-0,train-delivery-6,en,train,"Parcel tracking is stuck",delivery
+train-delivery-6-1,train-delivery-6,vi,train,"Theo dõi đơn hàng không cập nhật",delivery
+train-delivery-7-0,train-delivery-7,en,train,"Change shipping address",delivery
+train-delivery-7-1,train-delivery-7,vi,train,"Đổi địa chỉ giao hàng",delivery
+train-delivery-8-0,train-delivery-8,en,train,"Shipment has not moved",delivery
+train-delivery-8-1,train-delivery-8,vi,train,"Kiện hàng chưa được vận chuyển",delivery
+train-account-0-0,train-account-0,en,train,"Reset my password",account
+train-account-0-1,train-account-0,vi,train,"Đặt lại mật khẩu",account
+train-account-1-0,train-account-1,en,train,"I cannot login",account
+train-account-1-1,train-account-1,vi,train,"Tôi không thể đăng nhập",account
+train-account-2-0,train-account-2,en,train,"Change my email address",account
+train-account-2-1,train-account-2,vi,train,"Đổi email tài khoản",account
+train-account-3-0,train-account-3,en,train,"Account login is locked",account
+train-account-3-1,train-account-3,vi,train,"Tài khoản bị khóa đăng nhập",account
+train-account-4-0,train-account-4,en,train,"Forgot my password again",account
+train-account-4-1,train-account-4,vi,train,"Tôi quên mật khẩu",account
+train-account-5-0,train-account-5,en,train,"Email verification failed",account
+train-account-5-1,train-account-5,vi,train,"Xác minh email thất bại",account
+train-account-6-0,train-account-6,en,train,"How to update account email",account
+train-account-6-1,train-account-6,vi,train,"Cách cập nhật email tài khoản",account
+train-account-7-0,train-account-7,en,train,"Password reset link expired",account
+train-account-7-1,train-account-7,vi,train,"Liên kết đặt lại mật khẩu hết hạn",account
+train-account-8-0,train-account-8,en,train,"Login requires a code",account
+train-account-8-1,train-account-8,vi,train,"Đăng nhập yêu cầu mã",account
+test-refund-0-0,test-refund-0,en,test,"Please refund the extra payment",refund
+test-refund-0-1,test-refund-0,vi,test,"Vui lòng hoàn tiền khoản tính thêm",refund
+test-refund-1-0,test-refund-1,en,test,"I want to return item for refund",refund
+test-refund-1-1,test-refund-1,vi,test,"Tôi muốn trả hàng để hoàn tiền",refund
+test-refund-2-0,test-refund-2,en,test,"Refund for a broken product",refund
+test-refund-2-1,test-refund-2,vi,test,"Hoàn tiền sản phẩm bị hỏng",refund
+test-delivery-0-0,test-delivery-0,en,test,"I do not need a refund, just track my parcel",delivery
+test-delivery-0-1,test-delivery-0,vi,test,"Tôi không cần hoàn tiền, chỉ muốn theo dõi đơn hàng",delivery
+test-delivery-1-0,test-delivery-1,en,test,"Where is the shipping update",delivery
+test-delivery-1-1,test-delivery-1,vi,test,"Cập nhật vận chuyển ở đâu",delivery
+test-delivery-2-0,test-delivery-2,en,test,"The package arrived at the wrong address",delivery
+test-delivery-2-1,test-delivery-2,vi,test,"Đơn hàng đến sai địa chỉ",delivery
+test-account-0-0,test-account-0,en,test,"My password no longer works",account
+test-account-0-1,test-account-0,vi,test,"Mật khẩu của tôi không còn dùng được",account
+test-account-1-0,test-account-1,en,test,"Please fix my login",account
+test-account-1-1,test-account-1,vi,test,"Hãy sửa lỗi đăng nhập",account
+test-account-2-0,test-account-2,en,test,"Do not refund anything; I need to change my email",account
+test-account-2-1,test-account-2,vi,test,"Đừng hoàn tiền; tôi cần đổi email tài khoản",account
