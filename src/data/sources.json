@@ -688,5 +688,15 @@
     "phases": [
       "production"
     ]
+  },
+  "hf-tokenizers": {
+    "id": "hf-tokenizers",
+    "title": "Hugging Face — Tokenization algorithms",
+    "url": "https://huggingface.co/docs/transformers/main/en/tokenizer_summary",
+    "kind": "docs",
+    "reviewedAt": "2026-12-13",
+    "phases": [
+      "llm"
+    ]
   }
 }

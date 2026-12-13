@@ -1,0 +1,12 @@
+{
+  "en": {
+    "url": "/search/en.ab4615ad3ce7bb17.json",
+    "bytes": 352399,
+    "sha256": "ab4615ad3ce7bb17f237001cbdbb692ba6fa64d5c945be23ae37e2837cd28212"
+  },
+  "vi": {
+    "url": "/search/vi.5388527c7060fdf5.json",
+    "bytes": 435872,
+    "sha256": "5388527c7060fdf558f59b9e2f7903aab5bb0ead5a7ca039c16723a4de488400"
+  }
+}

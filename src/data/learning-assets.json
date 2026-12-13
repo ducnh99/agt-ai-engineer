@@ -349,8 +349,8 @@
     },
     "prod-cicd": {
       "url": "/downloads/lesson-prod-cicd.zip",
-      "bytes": 1729,
-      "sha256": "0f05af7a417645e06a2358d495e3ffbc8e6372e6b5a8c03de24d387652e46e48",
+      "bytes": 1756,
+      "sha256": "535938fd65ad01a61d97e72b91df15fb3ff84b13255fcbbe2965cecc7751e71c",
       "examples": 1
     },
     "p4-l1": {

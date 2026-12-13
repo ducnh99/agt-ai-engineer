@@ -55,6 +55,22 @@ for (const locale of ['en', 'vi']) {
   for (const term of glossary) search[locale].push({ id: term.id, type: 'term', title: term.term, path: `/glossary?term=${term.id}`, body: term.definition[locale] + '\n' + term.example[locale] });
   for (const project of projects) search[locale].push({ id: project.id, type: 'project', title: project.title[locale], path: `/projects/${project.id}`, body: [project.summary[locale], ...project.milestones.flatMap(m => [m.title[locale], ...m.steps.map(s => s[locale]), m.expected[locale]])].join('\n') });
 }
+const searchOutput = path.join(root, 'public/search');
+fs.mkdirSync(searchOutput, { recursive: true });
+const searchAssets = {};
+for (const [locale, documents] of Object.entries(search)) {
+  const bytes = JSON.stringify(documents);
+  const hash = crypto.createHash('sha256').update(bytes).digest('hex');
+  const filename = locale + '.' + hash.slice(0, 16) + '.json';
+  fs.writeFileSync(path.join(searchOutput, filename), bytes);
+  searchAssets[locale] = { url: '/search/' + filename, bytes: Buffer.byteLength(bytes), sha256: hash };
+}
+fs.writeFileSync(path.join(root, 'src/data/search-assets.json'), JSON.stringify(searchAssets, null, 2) + '\n');
+const progressCatalog = {
+  lessonIds: curriculum.lessons.map(lesson => lesson.id),
+  projects: projects.map(project => ({ id: project.id, title: project.title, milestoneIds: project.milestones.map(m => m.id) })),
+};
+fs.writeFileSync(path.join(root, 'src/data/progress-catalog.json'), JSON.stringify(progressCatalog) + '\n');
 fs.writeFileSync(path.join(root, 'src/data/learning-assets.json'), JSON.stringify({ projects: projectDownloads, lessons: lessonDownloads }, null, 2) + '\n');
 fs.writeFileSync(path.join(root, 'src/data/search-index.json'), JSON.stringify(search) + '\n');
 console.log(`Built ${projects.length} project archives, ${Object.keys(lessonDownloads).length} lesson archives, and bilingual full-content search.`);

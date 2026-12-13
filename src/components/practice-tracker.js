@@ -4,7 +4,7 @@ import Link from 'next/link';
 import { LuCheck, LuExternalLink, LuRotateCcw } from 'react-icons/lu';
 import { useProgress, updateProgress } from '@/lib/progress-store';
 import { safeArtifactUrl } from '@/lib/learning.mjs';
-import projects from '@/data/projects.json';
+import catalog from '@/data/progress-catalog.json';
 
 export function ProjectTracker({ project, locale }) {
   const { data, ready } = useProgress();
@@ -38,6 +38,6 @@ export function ProjectTracker({ project, locale }) {
 export function PracticeSummary({ locale }) {
   const { data } = useProgress();const vi=locale==='vi';
   return <section className="profile-practice"><div className="practice-heading"><h2>{vi?'Tiến độ thực hành':'Practice progress'}</h2><Link href={`/${locale}/projects`} className="text-link">{vi?'Mở projects':'Open projects'}</Link></div>
-    <div className="practice-summary-grid">{projects.map(project=>{const count=project.milestones.filter(m=>data.practice?.[project.id]?.completed?.[m.id]).length;return <Link className="practice-summary-card" href={`/${locale}/projects/${project.id}`} key={project.id}><strong>{project.title[locale]}</strong><span>{count}/{project.milestones.length} {vi?'mốc tự cập nhật':'self-reported milestones'}</span></Link>;})}</div>
+    <div className="practice-summary-grid">{catalog.projects.map(project=>{const count=project.milestoneIds.filter(id=>data.practice?.[project.id]?.completed?.[id]).length;return <Link className="practice-summary-card" href={`/${locale}/projects/${project.id}`} key={project.id}><strong>{project.title[locale]}</strong><span>{count}/{project.milestoneIds.length} {vi?'mốc tự cập nhật':'self-reported milestones'}</span></Link>;})}</div>
   </section>;
 }

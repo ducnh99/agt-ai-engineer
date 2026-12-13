@@ -1,6 +1,8 @@
 "use client";
 
 import Link from "next/link";
+import IntentLink from "./intent-link";
+import dynamic from "next/dynamic";
 import {
   LuHouse,
   LuMap,
@@ -33,9 +35,10 @@ import { SiPython } from "react-icons/si";
 import { useEffect, useRef, useState } from "react";
 import { useProgress, updateProgress, validBackup } from "@/lib/progress-store";
 import LanguagePicker from "./language-picker";
-import { PracticeSummary } from "./practice-tracker";
-import sourceCatalog from "@/data/sources.json";
 import { resetCompletion } from "@/lib/backup.mjs";
+
+const PracticeSummary = dynamic(() => import('./practice-summary'));
+const ResourcesView = dynamic(() => import('./resources-view'));
 
 const words = {
   vi: {
@@ -215,7 +218,6 @@ export default function Workspace({
       document.removeEventListener("keydown", handleKey);
     };
   }, [menu]);
-  const [resourceKind, setResourceKind] = useState("all");
   const lesson = lessons.find((l) => l.slug === lessonSlug),
     phase = phases.find((p) => p.slug === phaseSlug);
   const url = (l) => `/${locale}/phases/${l.phase}/lessons/${l.slug}`;
@@ -295,7 +297,7 @@ export default function Workspace({
     const items = lessons.filter((l) => l.phase === p.slug),
       count = items.filter((l) => state.completed[l.id]).length;
     return (
-      <Link
+      <IntentLink
         className={`phase-card color-${p.number}`}
         href={`/${locale}/phases/${p.slug}`}
         key={p.slug}
@@ -331,36 +333,15 @@ export default function Workspace({
           </span>
         </div>
         {progressBar((count / items.length) * 100, p.title[locale])}
-      </Link>
+      </IntentLink>
     );
   }
   function lessonList(items) {
-    return (
-      <div className="lesson-list">
-        {items.map((l, i) => (
-          <Link href={url(l)} key={l.id} className="lesson-row">
-            <span
-              className={`lesson-index ${state.completed[l.id] ? "checked" : ""}`}
-            >
-              {state.completed[l.id] ? (
-                <Icon name="check" />
-              ) : (
-                String(i + 1).padStart(2, "0")
-              )}
-            </span>
-            <div>
-              <h3>{l.title[locale]}</h3>
-              <span>
-                {phases.find((p) => p.slug === l.phase).title[locale]}
-              </span>
-            </div>
-            <span className="row-arrow">
-              <Icon name="arrow" size={18} />
-            </span>
-          </Link>
-        ))}
-      </div>
-    );
+    return <div className={`lesson-list color-${phase?.number || 1}`}>{items.map((l,i)=><IntentLink href={url(l)} key={l.id} className={`lesson-row ${state.completed[l.id] ? "is-read" : ""}`}>
+      <div className="lesson-card-top"><span className={`lesson-index ${state.completed[l.id] ? "checked" : ""}`}>{state.completed[l.id] ? <Icon name="check"/> : String(i+1).padStart(2,"0")}</span><span className="lesson-card-status">{state.completed[l.id] ? (locale === "vi" ? "Đã đọc" : "Read") : ""}</span></div>
+      <h3>{l.title[locale]}</h3>
+      <div className="lesson-card-bottom"><span>{locale === "vi" ? "Mở bài học" : "Read lesson"}</span><span className="row-arrow"><Icon name="arrow" size={18}/></span></div>
+    </IntentLink>)}</div>;
   }
   return (
     <div className={`app-shell min-h-screen view-${view}`}>
@@ -411,7 +392,7 @@ export default function Workspace({
         <div className="sidebar-label phase-label">{t.phases}</div>
         <nav className="phase-nav">
           {phases.map((p) => (
-            <Link
+            <IntentLink
               className={phaseSlug === p.slug ? "selected" : ""}
               aria-current={view === "phase" && phaseSlug === p.slug ? "page" : undefined}
               href={`/${locale}/phases/${p.slug}`}
@@ -420,7 +401,7 @@ export default function Workspace({
               <span className={`phase-dot dot-${p.number}`} />
               <span>{p.title[locale]}</span>
               <small>{String(p.number).padStart(2, "0")}</small>
-            </Link>
+            </IntentLink>
           ))}
         </nav>
       </aside>
@@ -438,7 +419,7 @@ export default function Workspace({
               <Icon name="menu" />
             </button>
             <span className="breadcrumb">
-              {view === "project" ? t.projects : t[view] || phase?.title[locale]}
+              {["phase", "lesson"].includes(view) ? phase?.title[locale] : view === "project" ? t.projects : t[view]}
               {view === "home" && (
                 <span className="header-spark">
                   <Icon name="spark" size={18} />
@@ -599,12 +580,12 @@ export default function Workspace({
                   </div>
                 </div>
               </section>
-              <h2 className="list-heading">{t.learn}</h2>
+              <div className="lesson-list-heading"><h2>{t.learn}</h2><span>{lessons.filter(l=>l.phase===phase.slug).length} {t.lessons}</span></div>
               {lessonList(lessons.filter((l) => l.phase === phase.slug))}
             </>
           )}
           {view === "lesson" && lesson && (
-            <div className="lesson-layout">
+            <div className={`lesson-layout color-${phase.number}`}>
               <article className="lesson-content">
                 <Link
                   className="text-link"
@@ -612,7 +593,8 @@ export default function Workspace({
                 >
                   <Icon name="back" size={17} /> {phase.title[locale]}
                 </Link>
-                <div className="page-heading">
+                <div className="page-heading lesson-title-block">
+                  <span className="lesson-title-badge">{t.phase} {phase.number} <span aria-hidden="true">/</span> {locale === "vi" ? "Bài" : "Lesson"} {String(lesson.order).padStart(2, "0")}</span>
                   <h1>{lesson.title[locale]}</h1>
                 </div>
                 {children}
@@ -714,86 +696,7 @@ export default function Workspace({
               <div className="phase-grid">{phases.map(card)}</div>
             </>
           )}
-          {view === "resources" && (
-            <>
-              <div className="page-heading">
-                <h1>{t.resources}</h1>
-              </div>
-              <div
-                className="resource-filters"
-                aria-label={
-                  locale === "vi" ? "Loại tài nguyên" : "Resource type"
-                }
-              >
-                {["all", "docs", "course", "engineering"].map((kind) => (
-                  <button
-                    key={kind}
-                    className={resourceKind === kind ? "active" : ""}
-                    aria-pressed={resourceKind === kind}
-                    onClick={() => setResourceKind(kind)}
-                  >
-                    {
-                      {
-                        vi: {
-                          all: "Tất cả",
-                          docs: "Tài liệu",
-                          course: "Khóa học",
-                          engineering: "Bài kỹ thuật",
-                        },
-                        en: {
-                          all: "All sources",
-                          docs: "Documentation",
-                          course: "Courses",
-                          engineering: "Engineering",
-                        },
-                      }[locale][kind]
-                    }
-                  </button>
-                ))}
-              </div>
-              <div className="resources-grid">
-                {Object.values(sourceCatalog)
-                  .filter(
-                    (source) =>
-                      resourceKind === "all" || source.kind === resourceKind,
-                  )
-                  .map((source, index) => (
-                    <a
-                      className={`resource-card color-${(index % 6) + 1}`}
-                      key={source.id}
-                      href={source.url}
-                      target="_blank"
-                      rel="noreferrer"
-                    >
-                      <span className="phase-icon">
-                        <Icon name="book" />
-                      </span>
-                      <span className="resource-type">
-                        {
-                          {
-                            vi: {
-                              docs: "Tài liệu",
-                              course: "Khóa học",
-                              engineering: "Bài kỹ thuật",
-                            },
-                            en: {
-                              docs: "Documentation",
-                              course: "Course",
-                              engineering: "Engineering article",
-                            },
-                          }[locale][source.kind]
-                        }
-                      </span>
-                      <h2>{source.title}</h2>
-                      <span className="text-link">
-                        {t.reference}
-                        <Icon name="external" size={17} />
-                      </span>
-                    </a>
-                  ))}
-              </div>
-            </>
-          )}
+          {view === "resources" && <ResourcesView locale={locale} />}
         </main>
       </div>
     </div>

@@ -33,6 +33,9 @@ for (const locale of ['en','vi']) {
       assert.ok(markup.includes(encode(section.definition[locale])), `${path}: concept is in server HTML, outside RSC payload`);
       assert.ok(markup.includes(encode(section.paragraphs[0][locale])), `${path}: full content is in server HTML`);
     }
+    assert.equal((markup.match(/class="reading-chapter/g)||[]).length, content[lesson.id].sections.length+1, `${path}: every chapter rendered`);
+    assert.ok(!markup.includes("deck-panel") && !markup.includes("deck-toolbar"), `${path}: no carousel`);
+    assert.ok(!/<section[^>]+class="reading-chapter[^>]+hidden/.test(markup), `${path}: no hidden chapter`);
     checked++;
   }
   for (const path of ['/projects','/labs','/glossary',...projects.map(p=>'/projects/'+p.id),...labs.map(l=>'/labs/'+l.id)]) {

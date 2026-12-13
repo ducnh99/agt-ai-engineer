@@ -9,7 +9,7 @@ test('CI validates the application without deployment credentials or paid infere
   assert.ok(Object.hasOwn(workflow.on, 'pull_request'));
   assert.equal(workflow.permissions.contents, 'read');
   const job = workflow.jobs.verify;
-  for (const command of ['npm ci', 'npm run lint', 'npm test', 'npm run build'])
+  for (const command of ['yarn install --frozen-lockfile', 'yarn lint', 'yarn test', 'yarn build'])
     assert.ok(job.steps.some(step => step.run === command));
   assert.ok(job.steps.some(step => step.run?.includes('node scripts/seo-smoke.mjs')));
   assert.ok(job.steps.some(step => step.run?.includes('node scripts/smoke.mjs')));

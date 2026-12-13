@@ -11,4 +11,6 @@ Write complete teaching material inside the site; references supplement it.
 - Not every concept requires code. Numerical examples, decision records, and workflow contracts can be more appropriate.
 - Review official sources and record source IDs. Keep prose original; references do not replace explanation.
 - Keep both locales complete. Stable lesson IDs preserve browser-local progress. Counts derive from curriculum data.
-- Reader sections are manual, with previous/next and a native section selector. No autoplay, notes, durations, learner quizzes, or anchor rail.
+- Render the complete lesson vertically with numbered headings. Examples, code, and explanatory figures belong next to the concepts they demonstrate. Do not introduce slide navigation, a section selector, hidden lesson content, notes, durations, learner quizzes, or an anchor rail.
+- Explain the operations in an example: identify inputs, trace transformations, interpret the output, and distinguish software failure from a model mistake. A definition and a link are not a lesson.
+- Use precise worked calculations where appropriate. Figures must use the same assumptions as the text, include accessible labels, and distinguish illustrative fixtures from measurements.

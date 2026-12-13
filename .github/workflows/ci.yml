@@ -24,10 +24,11 @@ jobs:
       - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7
         with:
           node-version: '22'
-          cache: npm
-      - run: npm ci
-      - run: npm run lint
-      - run: npm test
+          cache: yarn
+      - run: corepack enable
+      - run: yarn install --frozen-lockfile
+      - run: yarn lint
+      - run: yarn test
       - name: Check starter fixtures
         shell: bash
         run: |
@@ -35,7 +36,7 @@ jobs:
           for project in ticket-classifier knowledge-assistant approval-workflow cloud-deployment; do
             (cd "public/starters/$project" && python3 -m unittest discover -s tests -v)
           done
-      - run: npm run build
+      - run: yarn build
       - name: Check routes and SEO
         shell: bash
         run: |

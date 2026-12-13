@@ -2,12 +2,15 @@ export function normalizeSearch(value) {
   return String(value).toLocaleLowerCase().replaceAll('đ', 'd').normalize('NFKD').replace(/\p{M}/gu, '').replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
 }
 
+const preparedDocuments = new WeakMap();
 export function searchContent(documents, query) {
   const normalized = normalizeSearch(query).slice(0, 200);
   if (!normalized) return [];
   const words = [...new Set(normalized.split(/\s+/))];
   return documents.flatMap(doc => {
-    const title = normalizeSearch(doc.title), body = normalizeSearch(doc.body);
+    let prepared=preparedDocuments.get(doc);
+    if(!prepared){prepared={title:normalizeSearch(doc.title),body:normalizeSearch(doc.body)};preparedDocuments.set(doc,prepared);}
+    const {title,body}=prepared;
     if (!words.every(word => title.includes(word) || body.includes(word))) return [];
     const paragraphs = doc.body.split('\n');
     const snippet = paragraphs.find(p => words.every(w => normalizeSearch(p).includes(w))) || paragraphs.find(p => words.some(w => normalizeSearch(p).includes(w))) || paragraphs[0];

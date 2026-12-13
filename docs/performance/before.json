@@ -1,0 +1,145 @@
+{
+  "measurement": "Production HTML/RSC and directly referenced modern-browser assets (nomodule excluded); Brotli quality 5 estimates, not Core Web Vitals.",
+  "routes": {
+    "/en": {
+      "html": {
+        "raw": 61865,
+        "brotli": 11588
+      },
+      "rsc": {
+        "raw": 24182,
+        "brotli": 6603
+      },
+      "directJavaScript": {
+        "files": 8,
+        "raw": 575629,
+        "brotli": 163789
+      }
+    },
+    "/vi": {
+      "html": {
+        "raw": 62121,
+        "brotli": 11748
+      },
+      "rsc": {
+        "raw": 24212,
+        "brotli": 6612
+      },
+      "directJavaScript": {
+        "files": 8,
+        "raw": 575629,
+        "brotli": 163789
+      }
+    },
+    "/en/phases/python": {
+      "html": {
+        "raw": 55529,
+        "brotli": 10073
+      },
+      "rsc": {
+        "raw": 26221,
+        "brotli": 6761
+      },
+      "directJavaScript": {
+        "files": 8,
+        "raw": 575629,
+        "brotli": 163789
+      }
+    },
+    "/en/phases/python/lessons/python-first-program": {
+      "html": {
+        "raw": 78010,
+        "brotli": 14077
+      },
+      "rsc": {
+        "raw": 43452,
+        "brotli": 10512
+      },
+      "directJavaScript": {
+        "files": 8,
+        "raw": 575629,
+        "brotli": 163789
+      }
+    },
+    "/en/search": {
+      "html": {
+        "raw": 418249,
+        "brotli": 127533
+      },
+      "rsc": {
+        "raw": 389622,
+        "brotli": 124190
+      },
+      "directJavaScript": {
+        "files": 9,
+        "raw": 607920,
+        "brotli": 176074
+      }
+    },
+    "/en/glossary": {
+      "html": {
+        "raw": 98281,
+        "brotli": 17066
+      },
+      "rsc": {
+        "raw": 48476,
+        "brotli": 12529
+      },
+      "directJavaScript": {
+        "files": 9,
+        "raw": 607920,
+        "brotli": 176074
+      }
+    },
+    "/en/projects": {
+      "html": {
+        "raw": 52116,
+        "brotli": 10041
+      },
+      "rsc": {
+        "raw": 30367,
+        "brotli": 7407
+      },
+      "directJavaScript": {
+        "files": 9,
+        "raw": 607920,
+        "brotli": 176074
+      }
+    },
+    "/en/labs/thresholds": {
+      "html": {
+        "raw": 46424,
+        "brotli": 10174
+      },
+      "rsc": {
+        "raw": 26241,
+        "brotli": 7059
+      },
+      "directJavaScript": {
+        "files": 9,
+        "raw": 607920,
+        "brotli": 176074
+      }
+    },
+    "/en/labs/python": {
+      "html": {
+        "raw": 46858,
+        "brotli": 10141
+      },
+      "rsc": {
+        "raw": 26831,
+        "brotli": 7059
+      },
+      "directJavaScript": {
+        "files": 9,
+        "raw": 607920,
+        "brotli": 176074
+      }
+    }
+  },
+  "images": {
+    "public/social/en.png": 76556,
+    "public/social/vi.png": 76170,
+    "src/app/apple-icon.png": 4372
+  }
+}

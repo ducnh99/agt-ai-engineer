@@ -34,3 +34,10 @@ Overview, roadmap, nine phases, 71 lesson routes, resources, profile, localized 
 
 ## Expanded foundations
 - Separate Machine Learning, Deep Learning, and Cloud/System Design phases. Nine phase icon/palette assignments remain consistent on sidebar/cards. Docker keeps its legacy route; CI/CD lives with release and operations.
+
+## Continuous reader and primary controls (current)
+- All lesson sections are visible vertically. Remove slide navigation, section select, anchor rail, and per-section hiding.
+- Chapter headings, in-context examples, visible implementations and server-rendered diagrams create a readable hierarchy.
+- Lesson lists use two-column cards on desktop and one column on mobile; read state remains local.
+- Header/search/profile controls, secondary interactions, active filters and focus rings use the green primary palette. Semantic diagram colors remain distinct with labels.
+- Header is 72px desktop / 68px mobile; flag-only language trigger retains full-name popover.

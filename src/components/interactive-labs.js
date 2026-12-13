@@ -1,7 +1,8 @@
 "use client";
 import { useState } from 'react';
 import { confusionMetrics, vectorMetrics, estimateBudget } from '@/lib/learning.mjs';
-import PythonPlayground from './python-playground';
+import dynamic from 'next/dynamic';
+const PythonPlayground=dynamic(()=>import('./python-playground'));
 const tickets=[{id:'T01',score:.96,actual:true},{id:'T02',score:.82,actual:true},{id:'T03',score:.72,actual:false},{id:'T04',score:.64,actual:true},{id:'T05',score:.48,actual:false},{id:'T06',score:.35,actual:true},{id:'T07',score:.22,actual:false},{id:'T08',score:.08,actual:false}];
 const pct=value=>value===null?'N/A':`${(value*100).toFixed(1)}%`;
 function Thresholds({vi}){

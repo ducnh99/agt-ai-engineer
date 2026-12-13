@@ -1,11 +1,10 @@
 "use client";
 import { useSyncExternalStore } from "react";
-import curriculum from "@/data/curriculum.json";
+import catalog from "@/data/progress-catalog.json";
 import { validateBackup } from "./backup.mjs";
-import projects from '@/data/projects.json';
-const practiceCatalog = Object.fromEntries(projects.map(project => [project.id, project.milestones.map(m => m.id)]));
+const practiceCatalog = Object.fromEntries(catalog.projects.map(project => [project.id, project.milestoneIds]));
 const KEY = "ai-engineer-progress-v1";
-const ids = curriculum.lessons.map((l) => l.id);
+const ids = catalog.lessonIds;
 const empty = { version: 1, completed: {}, notes: {}, lastLesson: null };
 const server = { data: empty, ready: false, error: false };
 let snapshot = server;

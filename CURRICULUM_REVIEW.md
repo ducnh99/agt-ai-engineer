@@ -87,3 +87,9 @@ Số lượng bài không tương đương độ thành thạo. Hiện chưa có
 - [GitHub Actions](https://docs.github.com/en/actions/get-started/understand-github-actions)
 
 Các nguồn dùng để đối chiếu khái niệm và năng lực kỹ thuật; không được hiểu như một chuẩn chứng nhận tuyển dụng hoặc bảo đảm việc làm.
+
+## Rà soát chiều sâu theo phản hồi người học
+
+Rà soát bản trước cho thấy 47/71 bài dưới 350 từ giảng giải tiếng Anh, với nhiều bài ML/DL chỉ hơn 200 từ. Con số dùng để phát hiện vùng cần đọc lại, không làm tiêu chuẩn chất lượng. Đã bổ sung 71/71 bài ở cả hai locale: theo dấu runtime và data, tính toán cụ thể, diễn giải output, failure boundaries và tình huống sản phẩm riêng cho từng chủ đề. Các bài ngắn có thêm worked cases để người học thực sự đi qua dữ liệu và quyết định. Không khẳng định một lần sửa đã biến lộ trình thành chương trình chứng nhận năng lực.
+
+Reader hiện đọc dọc toàn bộ, không còn slide/section selector hoặc ẩn chương. Các ví dụ/code và hình vector, network, partitions, confusion matrix, object ownership, request/RAG/approval flows được đặt trong nội dung liên quan. Danh sách bài dùng cards responsive; controls/focus dùng xanh lá primary. Tests/build chỉ xác minh kỹ thuật, không thay review kiến thức của người có chuyên môn.

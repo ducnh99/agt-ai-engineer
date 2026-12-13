@@ -23,7 +23,7 @@ export async function renderPage(params, view, options = {}) {
     <Workspace
       locale={locale}
       view={view}
-      data={data}
+      data={{ phases: data.phases.map(p => ({ ...p, title: { [locale]: p.title[locale] }, project: { [locale]: p.project[locale] } })), lessons: data.lessons.map(l => ({ ...l, title: { [locale]: l.title[locale] } })) }}
       phaseSlug={phase}
       lessonSlug={lesson}
       routePath={info.path}
